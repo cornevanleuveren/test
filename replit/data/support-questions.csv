@@ -1,0 +1,2004 @@
+question,intent,words
+I happened to forget my password,passcode forgotten,6
+What is the function of the identity check,why verify identity,8
+Hello. I just noticed I was charged two times for a restaurant I visited this week. Can you reverse the additional charge?,transaction charged twice,22
+My exchange seems to have something wrong with it. I changed over Russian Ruble to UK pounds and it appears I was charged way more than I was supposed to be.,card payment wrong exchange rate,31
+How long will it take for me to get my card?,card arrival,11
+Please help!  The app won't let me cancel a money transfer.  I accidently sent money to an account that wasn't mine.  I need this cancelled immediately.,cancel transfer,26
+Is there anyway to use a cheque to top up?,top up by cash or cheque,10
+I finally got my card.  Now I want to link it.  Is that something you have to do or can I do that?,card linking,23
+I need to know what these extra charges are on my statement?,extra charge on statement,12
+Tell me how to delete my account.,terminate account,7
+Why can't I withdraw cash?,declined cash withdrawal,5
+I need you to delete my account right now.,terminate account,9
+"If I want to topup by card, how do I do it?",supported cards and currencies,12
+Can I be charged for exchanging foreign currency?,exchange charge,8
+I would like to cancel my order.,request refund,7
+How can I top up with my apple watch?,apple pay or google pay,9
+Why do you keep declining my payment?I tried several times already with this card and it is just not working.,declined card payment,20
+Can I have more than one card?,getting spare card,7
+Can I receive my salary with this in another currency?,receiving money,10
+How old do I need to be?,age limit,7
+There is a payment in the app I did not make,card payment not recognised,11
+Can I use a disposable virtual card for any purchase?,get disposable virtual card,10
+Cash I did not get showed up in my account,cash withdrawal not recognised,10
+An ATM machine didn't give me back my card.,card swallowed,9
+My refund is not showing up in my account. Where is it?,Refund not showing up,12
+Which flat currencies can I use from you?,fiat currency support,8
+I sent some money and the account hasn't recived the transfer I made.,transfer not received by recipient,13
+I am not sure but someone else might be using my card,compromised card,12
+Can you convert to EUR?,fiat currency support,5
+"Please double check my card - withdrawal was working fine so far, but this morning on the way to work it suddenly got declined!",declined cash withdrawal,24
+how much does it cost to add money to my card,top up by card charge,11
+Why am I being charged a hidden fee?,card payment fee charged,8
+Why have I not received a virtual card yet?,getting virtual card,9
+Are there downsides to using a disposable virtual cards?,disposable card limits,9
+How long does it take for a purchase to go from pending to authorised?,pending card payment,14
+Why isn't my money from a check deposit showing?,balance not updated after cheque or cash deposit,9
+I added money to the card but the transaction didn't go through,pending top up,12
+Will there be a fee if I receive a SEPA transfer,top up by bank transfer charge,11
+I wanted to know what discounts were offered for current exchanges as it is something that occurs frequently.,exchange charge,18
+My product hasn't arrived even though I ordered it a while ago. I want a refund!,request refund,16
+"When will I see my cash, since I already deposited my check?",balance not updated after cheque or cash deposit,12
+What should I do if I think that someone might be using me card?,compromised card,14
+What is needed for the identity verification?,verify my identity,7
+My card was declined,declined card payment,4
+I see a direct debit payment on my app that I did not do,direct debit payment not recognised,14
+Will a beneficiary not accept a transfer?,beneficiary not allowed,7
+my cash out is still pending,pending cash withdrawal,6
+I was charged extra or a hidden fee when I purchased something from you. What's the deal? I didn't authorize that charge.,extra charge on statement,22
+"I made a deposit a couple of days back it's, as of yet, not gone in! It would be ideal if you assist me with this",balance not updated after cheque or cash deposit,26
+"Apparently, I went out today to use my new card and was informed my payment was decline. This is really embarrassing, what happen?",declined card payment,23
+What is the maximum transactions I can use on a disposable card?,disposable card limits,12
+How long does it take to make an urgent transfer from China?,transfer timing,12
+The transfer on my account is not showing up.,balance not updated after bank transfer,9
+There's a card payment I didn't make,card payment not recognised,7
+"I had a cheque deposited, but I don't see my money yet?",balance not updated after cheque or cash deposit,12
+I cannot see a refund in my account,Refund not showing up,8
+What kind of cards are supported?  What currency?,supported cards and currencies,8
+I used an ATM and wanted to know why I was charged an extra fee.,cash withdrawal charge,15
+Can I choose my Visa or Mastercard?,visa or mastercard,7
+I am having problems with my contactless.,contactless not working,7
+Why are there multiple transactions showing for one purchase?,transaction charged twice,9
+I think there's been an unauthorized cash withdrawal from my account.,cash withdrawal not recognised,11
+Is there a disposable virtual card option?,get disposable virtual card,7
+My top-up is still pending,pending top up,5
+Will I be charged to top off my account?,top up by bank transfer charge,9
+"I'm pretty frustrated about a pound charge that keeps  showing up in my account statement. It's listed in the app as ""pending"", it never changes, and now I'm thinking someone's hacked my account!",extra charge on statement,33
+I withdrew some cash and the exchange rate seems to be wrong.,wrong exchange rate for cash withdrawal,12
+Is it possible for me to top up with cash?,top up by cash or cheque,10
+I have lost my card! What is my next step?,lost or stolen card,10
+What do I do about a debit on my account that I didn't make?,direct debit payment not recognised,14
+I just moved to the US how do I get a card?,country support,12
+"On my disposable card, is there a transaction limit?",disposable card limits,9
+My top-up was cancelled and I am writing to ask if I need to complete the 3D Secure authentication section before I submit it.,top up reverted,24
+What documents do you need to verify my identity?,verify my identity,9
+I did not get all the cash at ATM.,wrong amount of cash received,9
+I am inquiring about why there was an extra fee charged when I used an ATM.,cash withdrawal charge,16
+"I can't remember my app code, can you reset it?",passcode forgotten,10
+My card no longer works.,card not working,5
+I've tried several times to make a payment and every time my card is declined? Could my card be locked? I don't know what to do.,declined card payment,26
+Does the app allowing exchanges between USD and GBP,exchange via app,9
+"I made a transfer and according to the receiver ""they haven't received the right amount"" Its lesser than it should be.Now I have to transfer more money to make up for the missing amount . Can you please help me about this, what should be done ?",transfer fee charged,47
+What is the process for activating a new card.,activate my card,9
+My cash deposit hasn't posted to my account.,balance not updated after cheque or cash deposit,8
+Will the system automatically top up itself?,automatic top up,7
+I have a card payment that has been pending for some time and would like to know when it is going to go through.,pending card payment,24
+can the delivery be specific to my needs?,card delivery estimate,8
+I have tried a couple of times to make a purchase and my card keeps getting declined. Why do you keep denying my transfers? I have already tried a couple of times and it's not working.,declined transfer,36
+"I need you to stop the transfer I just started as soon as possible, I just realized it's not correct!",cancel transfer,20
+I just looked over my statement and I don't recognize the name of a card payment.,card payment not recognised,16
+How long do I have to wait for a US transfer?,transfer timing,11
+Help me access the card I already got so I can information from it.,card linking,14
+Someone stole my wallet with my card in it while vacationing in Spain. I really need my card blocked and a new one ordered.,lost or stolen card,24
+How do I fix a broken card?,card not working,7
+What other fiat currencies can I use?,fiat currency support,7
+My card payment has not been withdrawn from my account,reverted card payment?,10
+Is it right that I've been charged for transferring money?,transfer fee charged,10
+Why and I being charged this fee?,card payment fee charged,7
+I did not get the cash that is showing up in my app.,cash withdrawal not recognised,13
+What is the maximum number of transactions that I can put on a disposable card?,disposable card limits,15
+Is it possible to top up with Google Pay?,apple pay or google pay,9
+I believe that a card payment I made was cancelled.,reverted card payment?,10
+Please tell me how I can get a virtual card.,getting virtual card,10
+How do I activate a card?,activate my card,6
+"Hello. Please, would you tell me if you have or have not received funds for a refund that I recently requested for a big purchase? I've contacted the merchant, but I can't tell that they have taken any action on it.",Refund not showing up,41
+"i need help, i lost my card",lost or stolen card,7
+How do I deposit through bank transfer?,transfer into account,7
+Please tell me how to get a card if I reside in the US.,country support,14
+I need a disposable virtual card. Please tell me how to order one.,get disposable virtual card,13
+How is this transfer supposed to work? It's not working for me.,failed transfer,12
+I can't find my refund. Please help.,Refund not showing up,7
+The disposable cards - what are they for?,get disposable virtual card,8
+What locations can I get money from?,atm support,7
+I need to freeze my card as soon as possible. I just checked my account and saw that there have been several payments that I don't recognize over the course of a few days. Can we investigate and get my money back?,card payment not recognised,42
+Why did the ATM take my card and keep it?,card swallowed,10
+I'm having problems with ID verification,unable to verify identity,6
+can I choose delivery times to suite me?,card delivery estimate,8
+Why was my atm withdrawl declined,declined cash withdrawal,6
+My Google pay top up isn't working. Help.,apple pay or google pay,8
+Why am I being charged a fee for using my card? If there is some print out of places that charge me can you please send me that?,card payment fee charged,28
+Why am I being charged to withdrawal money?,cash withdrawal charge,8
+Is there a fee when I add money to my international card?,top up by card charge,12
+I got charged for with a fee for paying with my card.,card payment fee charged,12
+"I guess exchange rate for my payment was not correct, as i charged extra on the last saturday.",card payment wrong exchange rate,18
+Visa and Mastercard can both be received from you?,visa or mastercard,9
+How do I know what my PIN is?,get physical card,8
+I've tried using my card multiple times and it keeps getting declined.,declined card payment,12
+Help! I think someone has made a cash withdrawal with my card!,cash withdrawal not recognised,12
+What is the procedure to transfer money to my account?,transfer into account,10
+Someone used my card without my permission.,compromised card,7
+How long does it take for money to reach my account?,balance not updated after bank transfer,11
+There is a direct debit charge on my account that I don't recognize.,direct debit payment not recognised,13
+Am I limited to what ATM I can use my card?,atm support,11
+why must I prove ID,verify my identity,5
+I did a transfer but it is still pending.,pending transfer,9
+Please help me find my top-up verification code,verify top up,8
+The bank charged me fees for withdrawing cash!,cash withdrawal charge,8
+Can you tell me whats going on with my card it seems to be not working?,card not working,16
+Why hasn't my friend's transaction arrive yet?,transfer not received by recipient,7
+Can I still use my account without verifying my identity?,why verify identity,10
+What are the steps to finishing up with this account?,terminate account,10
+My transfer has not arrived.,transfer not received by recipient,5
+What are your supported countries?,country support,5
+"If I want a friend to top off my account, can they?",topping up by card,12
+How do I edit my personal details?,edit personal details,7
+The store card reader would not accept my card.,declined card payment,9
+"How do I close my account, since I'm dissatisfied?",terminate account,9
+Is there a reason there's an extra fee on my statement?,extra charge on statement,11
+How many disposable  cards are available per account?,disposable card limits,8
+i need a refund right away but the funds aren't available in my account,Refund not showing up,14
+How can I activate my new card? I didn't recieve any information with it about how to do so.,activate my card,19
+Need help to get my card to work.,card not working,8
+I can not find my refund.,Refund not showing up,6
+I have a payment that has not gone through yet,pending card payment,10
+Do you give out Visa or Mastercards?,visa or mastercard,7
+Why is my app showing me taking money that I did not take out?,cash withdrawal not recognised,14
+What is the procedure for me to get more cards on my account?,getting spare card,13
+What is the wait time for delivery to the US?,card delivery estimate,10
+Help me to set up contactless payments.,contactless not working,7
+Show me where to order my card.,order physical card,7
+need my details changed,edit personal details,4
+How is my ATM deposit not available yet?,pending cash withdrawal,8
+I need a refund. This is not what i wanted.,request refund,10
+Will there be extra charges regarding to adding money into my international card?,top up by card charge,13
+"On a card top-up, where can I verify?",verify top up,8
+Is it possible to dispute a debit payment from a couple of months ago.,direct debit payment not recognised,14
+I would like to be assisted with the activation of my card.,activate my card,12
+What do I do if my smart phone was stolen?,lost or stolen phone,10
+The exchange rate for my electronic payment is incorrect.,card payment wrong exchange rate,9
+"My card is showing a fee from when I used it, but I thought this card was supposed to be fee free?",card payment fee charged,22
+Is there a reason a payment is showing complete on my side but the person who is receiving it has not gotten it?,transfer not received by recipient,23
+How do you top-up using cash?,top up by cash or cheque,6
+Is there a problem with the payment that I see is still pending?,pending card payment,13
+I am angry that I got charged for using my card.,card payment fee charged,11
+I would like to cancel a transfer,cancel transfer,7
+Can I exchange currencies usign this app?,exchange via app,7
+"i put in money for vacation and its not showing. i need that money today, how long will it take",pending transfer,20
+Can I setup top ups in advance?,automatic top up,7
+i have yet to get my pin,get physical card,7
+Where would I find top up by cash deposit?,top up by cash or cheque,9
+Which ATMs accept this bill of fare ?,atm support,8
+What can I do about a direct debit transaction on my card that I didn't make?,direct debit payment not recognised,16
+What are the reasons to be charged a fee on card payments?,card payment fee charged,12
+Why wouldn't a transfer go through?,failed transfer,6
+How do I change my PIN abroad?,change pin,7
+Why am I not seeing the check I deposited this morning in my account?,balance not updated after cheque or cash deposit,14
+Why am I being charged to make cash withdrawals? I thought they were supposed to be free!,cash withdrawal charge,17
+My Identity verification hasn't passed yet is it possible to use my account?,why verify identity,13
+Why did it cost money to transfer funds?,transfer fee charged,8
+"I have a cash withdrawal that says it's pending, why?",pending cash withdrawal,10
+Where can the cards be delivered?,order physical card,6
+Why did my top up get pulled back out?,top up reverted,9
+I bought an item then noticed the exchange rate was wrong.,card payment wrong exchange rate,11
+I believe my card payment were reverted,reverted card payment?,7
+Why haven't I been given a virtual card yet?,getting virtual card,9
+Is it free for top ups?,top up by card charge,6
+I see a charge for a direct debit that was not me.,direct debit payment not recognised,12
+"As advised by you, i requested seller to refund my money. A week has passed but i haven't got any update from seller. Please track the refund with the seller.",Refund not showing up,30
+where can I change my address?,edit personal details,6
+My top up card needs verification and I don't know how to do it,verify top up,14
+Is my account accessible even though my verification of my identity has not passed yet?,why verify identity,15
+This stupid system is not letting me prove my identity.,unable to verify identity,10
+My card payment's cancelled,reverted card payment?,4
+Why am I being charged fees on some transactions but not on others? What am I missing here? I cannot find where to see the fee structure on my account. Help!,card payment fee charged,31
+Can I get a new card in China?,card about to expire,8
+How do I report a cash withdrawal that wasn't me?,cash withdrawal not recognised,10
+Google Pay won't let me top up.,apple pay or google pay,7
+I requested a refund from Next because the dress I purchased had three arm holes. They said they sent the refund last Wednesday which is nearly a week ago and I still don't have it.  Why not?,Refund not showing up,37
+My card is about to expire. What do I need to do to keep using my card?,card about to expire,17
+"I transferred money, why was charged for an extra fee?",transfer fee charged,10
+I cannot get my google pay to work.,apple pay or google pay,8
+Can you explain why the ATM is giving me less money than what I asked for?,wrong amount of cash received,16
+need to verify source of funds,verify source of funds,6
+I need to know when a payment will actually go through. I completed a payment using my card but it is just showing as pending at this point and it has been a while ago.,pending card payment,35
+I'd like to order an additional card,getting spare card,7
+Do i have to wait to get the pin or can i set up a pin,get physical card,16
+I made a payment but the app cancelled it.,reverted card payment?,9
+What is the reason for my card payment to be reverted?,reverted card payment?,11
+Do you guys have any age restrictions?,age limit,7
+Where can I get my card PIN?,get physical card,7
+Canceling my order is what I need to do right now.,request refund,11
+Why was I charged extra on my last UK pound to Russian ruble exchange?,card payment wrong exchange rate,14
+What is this witdrawal,cash withdrawal not recognised,4
+How long will it take to receive a virtual card?,getting virtual card,10
+Do I need to go to a physical bank to change my PIN?,change pin,13
+I really need to top-up my card today urgently but my card keeps getting declined!! Can you please resolve this problem or try an alternative,top up failed,25
+My cash withdrawal was short.,wrong amount of cash received,5
+I would like to receive my salary in a different currency. How does that work?,receiving money,15
+I still do not see the cash deposit in my account from last week. Why?,balance not updated after cheque or cash deposit,15
+I tried to use the ATM with foreign currency. The conversion rate applied was wrong.,wrong exchange rate for cash withdrawal,15
+I need to know what your exchange rates are.,exchange rate,9
+Will I get charged for topping up with an international card?,top up by card charge,11
+"I need a hand here, I need to top up cash.",top up by cash or cheque,11
+"I was trying to make a transfer and got an error message telling me it was not possible to make the transfer. This has never happened before, what happened?",beneficiary not allowed,29
+How can I receive my salary with a different currency?,receiving money,10
+How many disposable cards per person?,disposable card limits,6
+There is a €1 extra fee in my statement,extra charge on statement,9
+Can you tell me why I wasn't able to complete my transfer?,failed transfer,12
+How much am I allowed to top-up?,top up limits,7
+How can I create a disposable virtual card?,get disposable virtual card,8
+Can I electronically transfer funds into my account from my American Express?,supported cards and currencies,12
+My card won't work right now.,card not working,6
+how much is the fee for topping by card,top up by card charge,9
+There was a limited amount of money available at the time of my transaction.,wrong amount of cash received,14
+I noticed an extra pound charge?,extra charge on statement,6
+My last ATM request did not go through due to a declined card. Please cancel the request on my account.,pending cash withdrawal,20
+im worried about fraud how do you protect my account,verify my identity,10
+I cant get money out of the ATM with my card.  I just put my card in the ATM but it will not allow me to take any money out.  What do I need to do to fix this?,declined cash withdrawal,39
+"I'm interested in holding and exchange for flat currencies, what do you support?",fiat currency support,13
+This place has been too much work so I'd just like to close out my account & be done.,terminate account,19
+I think the exchange rate is wrong for my ATM withdrawal,wrong exchange rate for cash withdrawal,11
+What is the length of time for one of these items to come to the U.S?,card delivery estimate,16
+I'm not verifying my identity.,why verify identity,5
+The transfer that I was trying to complete was declined. What was the cause?,declined transfer,14
+How long does it actually take for a card payment to go through? There's one stuck since a couple of days already that doesn't seem to move,pending card payment,27
+Show me how to look at the source of my current funds?,verify source of funds,12
+"For the identity check, what kind of documents do I need to have?",verify my identity,13
+How much would an extra card cost?,getting spare card,7
+Am I able to top up with this cheque I received?,top up by cash or cheque,11
+Please explain why my top-up didn't go through.,top up failed,8
+There's a payment in the app that I didn't authorize.,card payment not recognised,10
+My account was charged a fee. When did you start charging extra for card payments?,card payment fee charged,15
+My ATM withdrawal was cancelled,declined cash withdrawal,5
+I only have a card from the US is that okay?,supported cards and currencies,11
+I bought something and already paid for it but now I don't see it.,reverted card payment?,14
+What kind of ATMs would this card be accepted at?,atm support,10
+Please tell me if I'm going to be charged for sending out more cards?,getting spare card,14
+"I have the funds, why can I not use my top-up?",top up failed,11
+Can my account be topped-up by friends of mine.,topping up by card,9
+I need a physical card.  What are the fees?,order physical card,9
+Send me my card now! ASAP,card delivery estimate,6
+I have a pending transaction,pending transfer,5
+How can I top up my account with a cheque?,top up by cash or cheque,10
+What kind of security protects my money?,verify source of funds,7
+what is source of my money,verify source of funds,6
+Someone stole my card!,lost or stolen card,4
+"Why did my transfer not work, it says it was declined?",declined transfer,11
+"I don't like the services, please close my account",terminate account,9
+I thought transfers were free. Why was I charged to transfer?,transfer fee charged,11
+Why is it taking so long to update my balance transfer?,balance not updated after bank transfer,11
+my card was frozen due to putting in the wrong pin too much.  how many tries do i have,declined cash withdrawal,19
+They used the wrong rate when I made a purchase with foreign currency.,card payment wrong exchange rate,13
+Which countries are you in?,country support,5
+Why is the transfer still pending?  Can I do something?,pending transfer,10
+Does it cost money to top up?,top up by card charge,7
+How do I reactivate a card I thought I lost?,card linking,10
+I've forgotten my passcode. Can I reset?,passcode forgotten,7
+"I made a cash deposit, but it hasn't shown up in my balance yet.",balance not updated after cheque or cash deposit,14
+How do I change to a different currency?,exchange via app,8
+Will you charge me more if I use a European bank card for a top up?,top up by card charge,16
+"My cash withdrawal says pending, why?",pending cash withdrawal,6
+I think my top-up has failed.,top up failed,6
+"I'm looking in the App and can't find my PIN, where should I look?",get physical card,14
+What are then rules on beneficiaries?,beneficiary not allowed,6
+i put money on my card and i dont see it on the balance,pending top up,14
+Are there limits as to where my card will be accepted?,card acceptance,11
+I would love one of the virtual cards!,getting virtual card,8
+I made a transfer from my UK account a couple of hours ago.  Could you please make sure everything went alright.,balance not updated after bank transfer,21
+I've never been to that store.  That's a fraudulent charge.,card payment not recognised,10
+What if my top up didn't work?,top up failed,7
+Please show me how my friend can send me money.,receiving money,10
+How do I dispute a direct debit transaction?,direct debit payment not recognised,8
+Why do you need to check my identity?,why verify identity,8
+Help me figure out how to link the new card.,card linking,10
+What is the max amount of top-ups?,top up limits,7
+Why would a transfer to an account not be allowed?,beneficiary not allowed,10
+I have duplicate charges for the same transaction,transaction charged twice,8
+Payment did not process,beneficiary not allowed,4
+I must change my address.,edit personal details,5
+Is there any cost to change foreign money to local?,exchange charge,10
+Where can I find out how to transfer money into my account.,transfer into account,12
+My order needs to be canceled.,request refund,6
+How do I add an existing card to the app?,card linking,10
+Are bank transfers immediate?,balance not updated after bank transfer,4
+"I blocked my card by mistake, how do I unblock it?",pin blocked,11
+Transfers from the US how long will the wait be?,transfer timing,10
+Where is the PIN for my card located?,get physical card,8
+I still haven't gotten my new card.  When will it get here?,card arrival,12
+Why am I being charged for getting cash?,cash withdrawal charge,8
+I tried to do a transfer and it hasn't worked!,failed transfer,10
+Why isn't the transferred money there?,balance not updated after bank transfer,6
+I am on vacation in Spain and think someone saw my pin when… Can I change it at a local ATM?,change pin,21
+I'd like to order another card,getting spare card,6
+I need another card,getting spare card,4
+Which merchants accept my card?,card acceptance,5
+The app reversed a top off I had.  What should I do?,top up reverted,12
+Do I get an actual card?,order physical card,6
+"If I wanted to change my PIN, how would I do that?",change pin,12
+Is there a fee to top up by bank transfers?,top up by bank transfer charge,10
+Why did I get charged more than once?,transaction charged twice,8
+Where can I order a card?,order physical card,6
+I'm trying to use a cheque to top up,top up by cash or cheque,9
+I am still awaiting the money I put into my account this morning.,balance not updated after cheque or cash deposit,13
+Can i choose a specific delivery date?,card delivery estimate,7
+How can I report that my card was stolen? I made a police report first.,lost or stolen card,15
+Can my friends top up my account?,topping up by card,7
+There was a purchase on my card recently to a name that I don't recognize at all. What can be done about this? I need my money back.,card payment not recognised,28
+My balance was not updated after transferring money.,balance not updated after bank transfer,8
+My account says I have money but I withdrew it in cash.,pending cash withdrawal,12
+"Hi, I am on vacation in Spain and someone stole my bag with my phone and wallet with cards and everything. Can you block it ASAP and then I want to order a new one also ASAP.",lost or stolen card,37
+"I was out today looking forward to paying with my new card, turns out the payment kept getting declined. This is really sad, what's going on?",declined card payment,26
+Are extra charges added for sending out additional cards?,getting spare card,9
+How do i change my identity?,verify my identity,6
+Why was I charged a fee for withdrawing money?,cash withdrawal charge,9
+I'm expecting to see a cash withdrawal but I'm still waiting.,pending cash withdrawal,11
+"I deposited a check, but haven't received the funds for it.",balance not updated after cheque or cash deposit,11
+"I would like to track a card sent to me, how do I do that?",card arrival,15
+Are there specific ATM's that I can draw money from?,atm support,10
+I want a refund for an item,request refund,7
+I've made more than one attempt to make a purchase and the card keeps getting declined. Why do you keep denying my transfers?,declined transfer,23
+Can we skip verifying?,why verify identity,4
+"I have been doing some online shopping, but when checking out, it keeps getting declined. I tried a few times and it wouldn't work. What could be wrong?",declined transfer,28
+How do i top up my google pay?,apple pay or google pay,8
+Delete all of my account information and my account right now.,terminate account,11
+I need to make my card PIN a different number,change pin,10
+Can I use app to reset PIN attempts?,card not working,8
+Why am I still waiting for a transfer?,balance not updated after bank transfer,8
+"I have been waiting for my transfer, shouldn't it be here already?",transfer timing,12
+How do I get selected for a visa card?,visa or mastercard,9
+Show me how to verify my identity?,verify my identity,7
+What steps do I need to take to exchange currencies?,exchange via app,10
+what are the steps to activate my card?,activate my card,8
+"I transferred money from the US, How long does it take?",transfer timing,11
+What do I do if my disposable virtual card doesn't work?,virtual card not working,11
+how come i was declined,declined cash withdrawal,5
+What is the refund procedure?,request refund,5
+Please cancel the transfer I just made.  I put in the wrong account number and can't seem to stop it on the app.,cancel transfer,23
+What does it mean if my payment is pending?,pending card payment,9
+Why is there a pending time on my transfer?,pending transfer,9
+do i have to talk to someone to close an account or can i in the app,terminate account,17
+There is a payment that I made that hasn't gone through yet.,pending card payment,12
+Is it possible to get a refund?,request refund,7
+"I'm not happy, I want to close my account.",terminate account,9
+I requested money from the ATM and it didn't give me as much as I requested.,wrong amount of cash received,16
+i need to proof my identity to you why and how?,why verify identity,11
+What is the virtual card and how can i get one?,getting virtual card,11
+Can I get a physical card,order physical card,6
+I have a charge I did not make.,card payment not recognised,8
+Where do I order a disposable virtual card?,get disposable virtual card,8
+I can't get the virtual card to work,virtual card not working,8
+IS there a fee to exchange currency?,exchange charge,7
+My phone has been stolen.  How can I make sure no one uses my account from it?,lost or stolen phone,17
+Can I change my PIN at any cash machines?,change pin,9
+How can I configure what currency my salary is in if it's in GBP?,receiving money,14
+"Hi, I made a transfer yesterday that I need to reverse.  I need to put the money in a different account.",cancel transfer,21
+How do I make my card appear on the app?,card linking,10
+What caused my cash withdrawal to be declined?,declined cash withdrawal,8
+is the a reason why my transfer has failed?,failed transfer,9
+"There was just a withdrawal but it wasn't me, I've never even visited the town where the withdrawal happened.",cash withdrawal not recognised,19
+I'm worried that my card has been compromised because I see a payment that I didn't make.,card payment not recognised,17
+I sent a payment but it isn't showing up in the app,transfer not received by recipient,12
+"A WD was just made on my account, but it was not me and I still have my card.  What to do?",cash withdrawal not recognised,22
+I have a fee for cash withdrawal,cash withdrawal charge,7
+My wallet doesn't show my recent top up.,topping up by card,8
+"I was charged twice for a restaurant, can you take the second charge off?",transaction charged twice,14
+Someone besides me might be using my card.,compromised card,8
+Is there a tracking number for the card you sent me?,card arrival,11
+Some cash was missing at ATM.,wrong amount of cash received,6
+What is the highest amount of top ups I'm allowed?,top up limits,10
+Can I quickly send a transfer from China?  How long will it take?,transfer timing,13
+Can I hold more than one currency?,fiat currency support,7
+What's my pin number?,get physical card,4
+"My transfer did not work, what was the reason?",failed transfer,9
+Can I choose between Visa or MasterCard?,visa or mastercard,7
+I just got my new card and tried using it and it was declined?,declined card payment,14
+I ordered online weeks ago and I never received my package in the mail and I don't want to wait any more. So if I could get my money back now that would be great.,request refund,35
+My contactless stopped working today for no good reason. It's not working no matter where I try to use it. Can you please help me fix it?,contactless not working,27
+My card payments have stopped.,reverted card payment?,5
+I have just read my statement and there is a payment I don't recognise.,card payment not recognised,14
+Could you help my figure out the exchange fee?,exchange charge,9
+what is the word?,direct debit payment not recognised,4
+i tried to withdraw money but was told i didn't have funds,declined cash withdrawal,12
+When did you start charging to make a withdrawal? How much is it now? I always thought it was free.,cash withdrawal charge,20
+What is the pending payment on my card about?,pending card payment,9
+"My cash withdrawal was declined, why?",declined cash withdrawal,6
+I don't recognize this payment at all!  Help!,card payment not recognised,8
+I couldn't make a transfer because it was declined,declined transfer,9
+Why did I only get $20 now the full amount I wanted?,wrong amount of cash received,12
+I withdrew $100 but only received $20,wrong amount of cash received,7
+How do I top up my account with a bank transfer?,transfer into account,11
+what to do about stolen phone,lost or stolen phone,6
+I am still waiting for a refund,Refund not showing up,7
+I am not able to purchase anything online! I have been using my card on multiple sites over a period of two weeks and none of the payments have gone through. Why is this happening?,reverted card payment?,35
+How do I replace my card before it expires?,card about to expire,9
+I did a transfer and I was charged a fee that shouldn't be there!,transfer fee charged,14
+I would like to exchange currencies on the app. How do I do this?,exchange via app,14
+Can I write a cheque to top up?,top up by cash or cheque,8
+Please explain why my top-up hasn't been processed yet?,pending top up,9
+I cannot activate my card.,activate my card,5
+"I've just made a money transfer to the wrong account, I need to stop the money from being moved as it may be going to someone I don't know.  Please can you help?",cancel transfer,33
+I think someone may be using my card.,compromised card,8
+Your ATM pin can be changed at any VISA or MasterCard ATM with PIN services. Certain countries don't support ATM pin changes.,change pin,22
+I can't find the virtual card,getting virtual card,6
+Seems like my transfer was declined how come?,declined transfer,8
+I still haven't received my card in the mail,card arrival,9
+is there a foreign currencies charge?,exchange charge,6
+I didn't make the direct debit payment on my account.,direct debit payment not recognised,10
+How long will it take the money to appear in my account?,transfer timing,12
+When will my top-up be completed?,pending top up,6
+I mistook my pin and now I am locked.  Can you unlock me?,pin blocked,13
+"Would you be able to offer me a discount, since I need to exchange currencies frequently?",exchange charge,16
+What fiduciary currencies are supported for tenure and exchange?,fiat currency support,9
+I received a decline message on a transfer,declined transfer,8
+"I still haven't received my card after two weeks, is it lost?",card arrival,12
+Why is there extra cash in my account?,cash withdrawal not recognised,8
+To receive money are there charges?,top up by bank transfer charge,6
+I cannot tell what my top up currently is.,topping up by card,9
+There is payment showing that I didn't do.,card payment not recognised,8
+There are a couple of payments with my card shown in the app that I really didn't make myself. What's going on with this?,card payment not recognised,24
+How old do kids have to be to open an account?,age limit,11
+Is the exchange rate the same on weekends as the weekdays?,exchange rate,11
+Will I be charged for adding money using an international card?,top up by card charge,11
+Can i have the item refunded?,request refund,6
+Can you tell me the countries you operate in?,country support,9
+How come I have pending transfers?,pending transfer,6
+Help!  My card is stolen.,lost or stolen card,5
+I want to request a physical card,order physical card,7
+I received the wrong amount of cash back,wrong amount of cash received,8
+I want to use my American Express for adding money into my account.,supported cards and currencies,13
+Do you take checks?,top up by cash or cheque,4
+I do not know where the transaction is.,transfer not received by recipient,8
+I placed my order a week ago. Is it ok that my card isn't here yet?,card delivery estimate,16
+with what can I verify my identity?,verify my identity,7
+Can I top up online?,top up by cash or cheque,5
+How much is the charge for a foreign currency exchange?,exchange charge,10
+Is there a fee for a cash withdrawal?,cash withdrawal charge,8
+may I have a Visa and a Mastercard from you.,visa or mastercard,10
+How do you decide what your exchange rates are?,exchange rate,9
+"Please cancel my most recent transfer, it was a mistake. This is an emergency. It needs to be canceled before it goes through.",cancel transfer,23
+Why verify the top-ups?,verify top up,4
+I was charged for getting cash.,cash withdrawal charge,6
+"I have checked the account information several times to be sure that it is correct, but the in country transfer I did a few days ago still has not appeared! What is the hold up?",transfer not received by recipient,35
+Why is there a charge when I took out money?,cash withdrawal charge,10
+I could not get the cash I wanted,wrong amount of cash received,8
+I wanted to take out $100 but I only got $20.,wrong amount of cash received,11
+How do I get a card in the EU?,country support,9
+Help Me!  I lost my card.  What should I do?,lost or stolen card,10
+"Can I change my pin at ATMs?  If so, what ones?",change pin,11
+When will my transfer from the US get here?,transfer timing,9
+The transfer to my account was not allowed.,beneficiary not allowed,8
+is there a limit to top up,top up limits,7
+What is the highest amount I can top-up?,top up limits,8
+Is there a charge for getting my money?,top up by bank transfer charge,8
+"Show me how to link the new card,",card linking,8
+When I purchased a product in another country the currency exchange was incorrect.,card payment wrong exchange rate,13
+"Hi, is everything in good standing with my card? I am receiving multiple ""decline"" messages.",declined card payment,15
+What documents are required for proof of identity?,verify my identity,8
+The first payment I attempted for my card at the store earlier did not process so I had to make a second attempt. The second time it worked. It now appears I was charged twice. After looking at the app I see a pending charge. Please remove the pending amount because it is clearly not accurate and was declined.,transaction charged twice,59
+"Is there something wrong with my card payment? It's been pending a really, really long time.",pending card payment,16
+"I wanted to transfer money to another account, but now I don't have to so I'd like to cancel said transfer. How can I do that?",cancel transfer,26
+"Why is my transfer appearing as ""pending""?",pending transfer,7
+Can I use this all over the world?,country support,8
+Can I track history on funds?,verify source of funds,6
+"I transferred 7,000 to a receiver outside the EU and they received a lesser amount than what I sent, Unfortunately, now I must send an additional transfer to the receiver so that they can receive the full amount I initially sent.  I'm not sure why they received a lesser amount than what I initially sen, but can you please look into this and let me know what happened?",transfer fee charged,68
+The ATM keeps declining my Transaction . I tried two different ATMs already can you please check if everything is okay with my account?,declined cash withdrawal,24
+why do I need to show ID,verify my identity,7
+"I don't know my PIN, how can I find that out?",get physical card,11
+How's the exchange rate looking right now?,exchange rate,7
+"Is something wrong with my account, my balance didn't change after I transferred some money",balance not updated after bank transfer,15
+Transfer isn't working?,failed transfer,3
+The ATM is showing it gave me the money I requested but I didn't get that amount.,wrong amount of cash received,17
+Can I top up?,top up limits,4
+"I've been waiting since Friday, where is my money?",transfer not received by recipient,9
+Where can I find your exchange rates?,exchange rate,7
+Hello I have a UK account.  Can you please check if everything is alright with it?  I made a transfer a couple hours ago but it doesn't show up yet.,balance not updated after bank transfer,30
+How can I change my name in my profile?,edit personal details,9
+I did a card payment but its status is still coming as pending. Please check and inform when it would complete.,pending card payment,21
+I am not satisfied with your company and wish to delete all accounts immediately.,terminate account,14
+The app is showing that I received alot more money than I actually received from the ATM. This occurred earlier today.,wrong amount of cash received,21
+Can i make several disposable cardsper day?,disposable card limits,7
+What is the process to link the new card?,card linking,9
+"I withdrew money from an ATM today, and now my account is showing a different amount than what I withdrew. I checked the amount the ATM gave me, and it looks like it gave me the wrong amount of money. What is the best thin for me to do to get this fixed?",wrong amount of cash received,53
+"My card was used without my permission, what do I do?",compromised card,11
+What do I need for the identity check?,verify my identity,8
+"Why did I get charged a fee, I thought it was free?",cash withdrawal charge,12
+Can I do more than 10 transactions with a disposable card?,disposable card limits,11
+Can you tell me what is wrong ? I top-up with you all the time but this time it just shows my top-up as pending. What is happening?,pending top up,28
+Is there any reason my cash withdrawal still shows as pending?,pending cash withdrawal,11
+Why has my top up been returned?,top up reverted,7
+How do I reset my passcode?,passcode forgotten,6
+The card payment I made didn't work.,declined card payment,7
+Can I use my card in another institutions ATM?,atm support,9
+I transferred some money to my mom 2 days ago and she has not received it. I double checked the information and it looks right. Can you help me?,transfer not received by recipient,29
+Can you refund my purchase?,request refund,5
+It seems like a transfer is pending.,pending transfer,7
+How do I request a disposable virtual card?,get disposable virtual card,8
+The app is saying I made a withdrawl but I didn't.,cash withdrawal not recognised,11
+"I made an international purchase, but the exchange rate was wrong",card payment wrong exchange rate,11
+I have an emergency and lost my phone.  I need help accessing my account.,lost or stolen phone,14
+Can I exchange from USD to GBP?,exchange via app,7
+Can you tell me how I go about activating a new card?,activate my card,12
+My identity can't be verified.,unable to verify identity,5
+How do I set my physical card PIN?,get physical card,8
+Where is my refund? it appears to be missing.,Refund not showing up,9
+I punched in the wrong pin too many times and I'm locked out.,pin blocked,13
+Where can I order a card when I am in China?,card about to expire,11
+"As I double checked that I have the correct account details that i submitted , they're right for sure. Transfer is still pending so far.",pending transfer,25
+Please can you block the transaction I just sent from my account? It was a payment but I accidently typed in the wrong details and think it might have gone to the wrong place.,cancel transfer,34
+I got some cash in the ATM but its still pending,pending cash withdrawal,11
+Is there a top-up fee if you add money in USD?,top up by card charge,11
+I'm having a hard time proving my identity.,unable to verify identity,8
+Why are my withdrawals suddenly being declined?,declined cash withdrawal,7
+Can you tell me why I can't make any transactions?,card not working,10
+Is my credit card supported for top-ups?,supported cards and currencies,7
+What should I do if I think there are unauthorized transactions?,compromised card,11
+After transfering some money my balance hasn't changed.,balance not updated after bank transfer,8
+Is it possible to order a virtual card?,getting virtual card,8
+"my payment was rejected, do you know why?",declined card payment,8
+Is my card lost? I am still waiting for it to be delivered.,card arrival,13
+When does my transfer from the US arrive in my account?,transfer timing,11
+Are there discounts for frequent currency exchanges?,exchange charge,7
+I need to do a card activation.,activate my card,7
+Why is the purchase I made this morning still pending?,pending card payment,10
+Why did the ATM cancel my transaction,declined cash withdrawal,7
+can i order cards on the app,order physical card,7
+I ordered my card but it still isn't here,card arrival,9
+how can i add money from my amex card,supported cards and currencies,9
+My statement indicates I made a payment to an unfamiliar merchant.,card payment not recognised,11
+Can I only top-up digitally? Or could I use cash?,top up by cash or cheque,10
+Why have I received a rebate for my payment after a week?,reverted card payment?,12
+Do I have to go somewhere to activate my card?,activate my card,10
+"My ID verification hasn't gone through yet, but can I use my account anyway?",why verify identity,14
+I was charged the wrong exchange rate on a purchase,card payment wrong exchange rate,10
+Can I get a Visa from you?,visa or mastercard,7
+I've been charged an extra £1 and I don't know what it's for,extra charge on statement,13
+I am locked out from entering my pin.,pin blocked,8
+Is it free to transfer money or is there a fee?,transfer fee charged,11
+Why was I charged twice for the same transaction?,transaction charged twice,9
+How will I get my card?,card delivery estimate,6
+Why is the payment from my card still pending?,pending card payment,9
+I can't figure out how to unblock my pin number. Can you help me?,pin blocked,14
+"How do I know if I will get my card, or if it is lost?",card arrival,15
+My card is missing.  Please help.,lost or stolen card,6
+My app is showing a cash balance that I did not receive.,cash withdrawal not recognised,12
+I wanted to purchase something online but the payment was returned back to me. This has been going on for a couple of weeks. Please tell me what is going on here?,reverted card payment?,32
+"So much time has gone by, the pending status shouldn't still be there shouldn't it?",pending cash withdrawal,15
+How to access my virtual card,getting virtual card,6
+What is necessary for the identity verification?,verify my identity,7
+the exchange rate was different than expected,wrong exchange rate for cash withdrawal,7
+The exchange rate for foreign ATM currency is wrong.,wrong exchange rate for cash withdrawal,9
+"Errors keep showing up every time I try to make this transfer and I am on a time crunch,  could you please help.",failed transfer,23
+"My salary is received in the form of GBP. Is it necessary to configure this? If so, where is this done?",receiving money,21
+"I tried to get money out of the Notting Hill ATM earlier, but I wasn't able to get it to work. Is my card with issue? It's the first time I tried using it.",declined cash withdrawal,34
+I believe my exchange rate is incorrect,wrong exchange rate for cash withdrawal,7
+"Please help me in this, as i was unable to make any payment by my new card,  it was getting declined repeatedly. I am not very happy with this incident.",declined card payment,30
+Is the fee with my cash withdrawal a mistake?,cash withdrawal charge,9
+"Hello,  I have recharged topup but account is not credited. Please help me in this, i guess there is some defect in system.",top up reverted,23
+Can you give me a virtual card?,getting virtual card,7
+what are the reasons I have to proof my identity to you?,why verify identity,12
+I want to close my account. The service you provide is unsatisfactory to me.,terminate account,14
+What's going on? I was just recently charged for an ATM withdrawal. I've never seen this charge before and before it's always been free.,cash withdrawal charge,24
+where can i deposit a check,top up by cash or cheque,6
+Can i receive transfers from my employer to this account?,receiving money,10
+I deposited cash into my account and I'm having trouble seeing it on my account.,balance not updated after cheque or cash deposit,15
+Why on earth is the exchange rate so bad?   Can I get a rate closer to the actual interbank rate?,card payment wrong exchange rate,20
+I haven't received my virtual card yet!!,getting virtual card,7
+The app rejected my top up,top up failed,6
+"I was overcharged at an ATM while on vacation. I needed cash so I had to use it, but your charges are outregous and I wish I would have known beforehand.",wrong exchange rate for cash withdrawal,31
+I want to apply for a Visa card.,visa or mastercard,8
+how do I speed up identity verification?,why verify identity,7
+Why does my transfer keep failing? I've tried 5 times and they all failed.,failed transfer,14
+What is the process for unlocking the pin?,pin blocked,8
+Where can I modify my details?,edit personal details,6
+how to change name on account,edit personal details,6
+Do you have a limit for someone's age?,age limit,8
+I have not seen any changes in my account balance(s) after making a transfer.,pending transfer,14
+where do i find out about exchange fees,exchange charge,8
+How do I verify the source of my funds?,verify source of funds,9
+I'm still waiting on my new card to be delivered!,card arrival,10
+Will this card work at any ATM?,atm support,7
+Is there an additional charge to exchange currencies?,exchange charge,8
+Can I have it by a certain date?,card delivery estimate,8
+Are cards available in the EU?,country support,6
+How can my account have money transferred into it?,transfer into account,9
+I got some cash out of the ATM over the holiday and it seems that I've been grossly overcharged. I wouldn't have done that if I knew of these outrageous charges!,wrong exchange rate for cash withdrawal,31
+The amount of cash I requested to withdrawal did not match what I received when exchanged,wrong exchange rate for cash withdrawal,16
+"I have been double charged for a couple of things this week, and would appreciate a refund for the duplicate charges.",transaction charged twice,21
+I'm not happy with the services I'm getting with this company. Can you please delete my account?,terminate account,17
+Where does the exchange rate stand right now?,exchange rate,8
+When will my refund come through,Refund not showing up,6
+There's a cash withdrawal on my account that I didn't make,cash withdrawal not recognised,11
+I cannot get my disposable virtual card to work,virtual card not working,9
+Why can't I use this beneficiary?,beneficiary not allowed,6
+from where are coming your exchange rates?,exchange rate,7
+Can I add funds directly from my Apple Watch?,apple pay or google pay,9
+I don't have my passcode to access the app.,passcode forgotten,9
+"my card was refused, why?",declined card payment,5
+I want to cancel my card. I think someone else is using it.,compromised card,13
+I sent money and the recipient has not received their money after two weeks.,transfer not received by recipient,14
+There is a payment I don't recognise!,direct debit payment not recognised,7
+How do I go about getting a virtual card?,getting virtual card,9
+am i able to receive my salary this way?,receiving money,9
+"help, I see money missing I didn't take out.",cash withdrawal not recognised,9
+Can third party fees affect a transfer?,top up by bank transfer charge,7
+How old do my kids need to be to open an account?,age limit,12
+"Why is there now a charge for making cash withdrawals? I wanted some cash after I went to the grocery store, and there's a new fee!",cash withdrawal charge,26
+My cash deposit from a week ago is still not in my account. Can you help me please?,balance not updated after cheque or cash deposit,18
+My transfer has been pending for a long time now. I already double checked my account info and it is correct. Why is it taking so long in 2018 to transfer money?,pending transfer,32
+is there a way to change name?,edit personal details,7
+The ATM wouldn't allow me to withdraw money,declined cash withdrawal,8
+"I need to add more funds to my card today because it keeps being declined, and I need to use it immediately. Can you fix this or tell me alternatives?",top up failed,30
+"Someone has a copy of my card !! I definitely still have it here but someone just made a 500£ cash withdrawal, HELP!",cash withdrawal not recognised,23
+"I deposited a check yesterday and Im not seeing it in my account. i need the money, is there something wrong with my account? check it out please",balance not updated after cheque or cash deposit,28
+How many physical cards am I allowed to have?,getting spare card,9
+Unusual direct deposit,direct debit payment not recognised,3
+How much can I top up on my card?,top up limits,9
+why isnt my cash withdrawal showing,pending cash withdrawal,6
+What should I do if the atm eats my card?,card swallowed,10
+Why was I charged when taking out money?,cash withdrawal charge,8
+Is there a tracking number for the card?,card arrival,8
+what are the exchange rates for getting cash,wrong exchange rate for cash withdrawal,8
+What cards do you support,supported cards and currencies,5
+Tell me how to top up my account using bank transfer.,transfer into account,11
+I have an odd payment in my statement,card payment not recognised,8
+When going to the ATM to take out some cash today my withdrawal was  declined.  I need to fix this problem as soon as possible. whats going on?,declined cash withdrawal,28
+Is there a  way to  get around fees,card payment fee charged,8
+I have tried 5 times at this point to complete a transfer that's simply standard. What appears to be the problem? Is your system messed up?,failed transfer,26
+Can I get some help activating my new card?,activate my card,9
+The app is telling me that I am not me.,unable to verify identity,10
+Do I need any kind of proof for the identity check?,verify my identity,11
+Why did my transfer not work?,failed transfer,6
+What is the procedure of unblocking my PIN?,pin blocked,8
+The exchange rate for my card payment doesn't seem right.,card payment wrong exchange rate,10
+How long does transfer from the US take?,transfer timing,8
+Since I just got married I need to change my name.,edit personal details,11
+I need a new card before it expires.,card about to expire,8
+How can I verify if a cash withdrawal was made from my account? I still have my card with me but I did not authorize the withdrawal that just occurred.,cash withdrawal not recognised,30
+I am still waiting for a money transfer to process.,pending transfer,10
+How long before transferred money shows up?,balance not updated after bank transfer,7
+Do I have a Visa card as an option?,visa or mastercard,9
+How can correct Top up with the app to work correctly?,top up failed,11
+I'd like to know what you guys look at to decide an exchange rate,exchange rate,14
+The passcode isn't working for me.,passcode forgotten,6
+Where can I get a new passcode?,passcode forgotten,7
+What's the process for terminating an account?,terminate account,7
+I have trouble proving my identity.,unable to verify identity,6
+My payment didn't work and the money is in back in my account.,reverted card payment?,13
+"Hello. I looked at my account and see that a transaction I tried to do is pending, but I did not complete that transaction. When I was at the ATM, the machine declined my card. Can you make sure that transaction does not go through because I definitely did not receive the money.",pending cash withdrawal,53
+There is a Direct Debit that looks suspicious.,direct debit payment not recognised,8
+I transferred money but the recipient does not see the funds in their account?,transfer not received by recipient,14
+I can't see my Google Pay top up. Is it not working correctly?,apple pay or google pay,13
+I requested for a top-up but it has not reflected,top up failed,10
+I really want a physical card. How do I get one?,order physical card,11
+How can I setup automatic top-up?,automatic top up,6
+I think that the exchange rate for the withdrawal of my cash is not right.,wrong exchange rate for cash withdrawal,15
+how long does delivery take?,card delivery estimate,5
+How come I didn't get a virtual card yet?,getting virtual card,9
+Do you charge for sending out more cards?,getting spare card,8
+I cannot get my card out of the ATM.,card swallowed,9
+who charged my card,transfer fee charged,4
+How do I get my cash withdrawal to show?,pending cash withdrawal,9
+Do you know what your exchange rates are?,exchange rate,8
+How did you arrive at the rate of exchange? I thought that I would get more cash.,wrong exchange rate for cash withdrawal,17
+I'd like to discuss an order I placed quite a long time ago. I have yet to receive it and am growing upset.  I want a refund as I now refuse to pay for the product.,request refund,36
+Why didn't my top up work?,top up reverted,6
+I got a notice from my app that I withdrew cash but I don't remember doing so. How do I fix this?,cash withdrawal not recognised,22
+I'm still waiting for a money transfer to show.,pending transfer,9
+How fast can I transfer something from China?,transfer timing,8
+Why did my top-up not go through?,top up reverted,7
+It is urgency. Please freeze my card now. As someone in some odd remote town has withdrawn some money by using my card. As i did not withdraw any money.,cash withdrawal not recognised,30
+Do I need to verify my top-up card?,verify top up,8
+"I put cash in my account, but I don't see it.",balance not updated after cheque or cash deposit,11
+I did a transfer and was charged a fee that should not have been charged!,transfer fee charged,15
+I am not able to prove my identity,unable to verify identity,8
+Why am I unable verify my id?,unable to verify identity,7
+I took out money from the ATM and it's still showing as pending?,pending cash withdrawal,13
+My balance doesn't include my latest transfer,balance not updated after bank transfer,7
+I see a $1 charge in a transaction.,extra charge on statement,8
+"If I want to get an account for my daughter, can I do that?",age limit,14
+Can my children open an account?,age limit,6
+Can you tell me if I can track the card you sent me?,card arrival,13
+Will my transfer be done soon?,pending transfer,6
+What should I do if I think someone is using my card without my permission?,compromised card,15
+What is your policy on withdrawing cash from an ATM? There is a fee on my account that wasn't there before I paid for my groceries.,cash withdrawal charge,26
+I got charged fees for withdrawing cash!,cash withdrawal charge,7
+There is unusual activity on my account and I believe someone took my card.,compromised card,14
+How can I get my Google pay top up to work?,apple pay or google pay,11
+How long does it take for the transfer to go through?,transfer not received by recipient,11
+Can I top off with a debit card?,supported cards and currencies,8
+My transfer is stuck pending? How do we fix it to it goes through?,pending transfer,14
+I got a fee when paying with my card,card payment fee charged,9
+Please help me.  My card is missing.,lost or stolen card,7
+Does it matter if I use Visa or Mastercard?,visa or mastercard,9
+I was supposed to get a refund but it is not showing up on my card,Refund not showing up,16
+My salary is deposited in GBP. Do I need to choose the currency?,receiving money,13
+A payment I made is for a wrong amount can you help me correct the mistake.,cancel transfer,16
+My transfer didn't work! Help!,failed transfer,5
+My transfer into my account isn't showing up.,balance not updated after bank transfer,8
+can I top up an apple pay?,apple pay or google pay,7
+I made a payment but it was returned.,reverted card payment?,8
+"Hello, I have noticed a problem on my recent withdrawal at the banks atm machine.  I made a transaction and upon receiving my funds from the machine, a fee was assessed to my withdrawal.  Are these types of transactions free of charge?",cash withdrawal charge,42
+I think a payment I made with a card was cancelled.,reverted card payment?,11
+My app says I withdraw money from my account from an ATM.,cash withdrawal not recognised,12
+"Hello, I'm a brand new customer and tried topping up for the first time today. It has been pending for half an hour and doesn't seem to be working. Please resolve this.",pending top up,32
+What does it mean when it says I have a payment pending?,pending card payment,12
+How can I edit my personal details in the app?,edit personal details,10
+Will I get charged on a foreign currencies exchange?,exchange charge,9
+One of my card payments looks like it's stuck but I have made the payment days ago. How long until the payment will be applied to my account?,pending card payment,28
+"I froze my account, but how do I order a replacement card?",compromised card,12
+I do not recognise the card payment.,card payment not recognised,7
+How can I change to my married name?,edit personal details,8
+what currencies can i exchange between on your app?,exchange via app,9
+Which countries do you support?,country support,5
+I've made a card payment a couple of days ago now but it looks like the money is stuck. How long does it typically take for the payment to go through?,pending card payment,31
+What forms of ID do you need for identity verification?,verify my identity,10
+I have a question about fee for cash withdraw.,cash withdrawal charge,9
+Why does top-up need to be verified?,verify top up,7
+Supported countries,country support,2
+How come I can't seem to verify my id?,unable to verify identity,9
+I have made several unsuccessful attempts to make a transfer.  I'm getting frustrated at getting error messages and it not going through.,beneficiary not allowed,22
+A pending charge of 1L appears on my statement.  Please explain as I have not made a purchase for that amount,extra charge on statement,21
+Are you going to charge me to top up my card?,top up by card charge,11
+Is my top up not working?,pending top up,6
+I need immediate assistance in canceling a transfer which was a mistake. Please help me quickly so this does not go through.,cancel transfer,22
+Why hasn't my friend received the money i sent them yet?,transfer not received by recipient,11
+"Hi, I'm trying to purchase a flat and I'm needing the first payment for the mortgage to go through on the flat I'm trying to buy. For some reason I keep getting an error.can you assist in making this transfer? What is going on?",failed transfer,44
+I think someone is using my card without my permission!,compromised card,10
+How do your exchange rates factor in?,exchange rate,7
+My card is missing!  Help!,lost or stolen card,5
+I need to verify my funds.,verify source of funds,6
+What countries can I use your services?,country support,7
+What should I do if I think my card was stolen?,lost or stolen card,11
+Where will I get my card?,order physical card,6
+Would I be able to get a second card?,getting spare card,9
+I see a duplicate payment.,transaction charged twice,5
+How does the exchange rate work?,exchange rate,6
+My package is taking too long to arrive and I don't want it anymore. Can I get a refund?,request refund,19
+Where do I find the auto top up option?,automatic top up,9
+How do I get started when I get my card?,get physical card,10
+"My PIN seems to be blocked, help me access it?",pin blocked,10
+Does it cost to top up my card?,top up by card charge,8
+What should I do if I see a withdrawal is pending?,pending cash withdrawal,11
+"Over the holiday I withdrew cash from the ATM and it seems that I was severely overcharged. Had I known that I would be charged those fees, I would not have used the ATM!",wrong exchange rate for cash withdrawal,34
+Money was transferred to me and I am unable to see it,pending transfer,12
+Is there any way I can get more physical cards to use with my account?,getting spare card,15
+I was checking my statement and my top-up has been reverted,top up reverted,11
+Is there an extra fee to exchange currencies?,exchange charge,8
+I need some help now please! There are some transactions on my account that I do not remember purchasing. Can they be reversed? Can you please cancel or freeze my card so I don't keep getting charged?!,card payment not recognised,37
+How can I use my American Express to add money into my account?,supported cards and currencies,13
+I have questions about how to transfer money to my account.,transfer into account,11
+I made a purchase but never expected to see a fee charged for the transaction.,card payment fee charged,15
+how much does a card cost and why do you charge me,order physical card,12
+There are a couple of payments with my card shown in the app that in reality I didn't make. Maybe someone has access to my card?Can you check whats the issue ?,card payment not recognised,32
+what is the exchange rate for foreign ATMs,wrong exchange rate for cash withdrawal,8
+I just noticed my transfer was declined and I don't know why. Can you help me?,declined transfer,16
+"Help, I don't see my money i just added.",pending top up,9
+Where can I use a disposable card?,disposable card limits,7
+I want a mastercard,visa or mastercard,4
+Why is my identity verification process not working?,unable to verify identity,8
+Why did you decline my transfer?,declined transfer,6
+Why is there a payment I didn't do in my app?,card payment not recognised,11
+What is needed to activate my card?,activate my card,7
+Some cash has been withdrawn but I didn't do it.,cash withdrawal not recognised,10
+There is a direct debit payment that I did not make.,direct debit payment not recognised,11
+Why did I get a $1 extra fee on the statement?,extra charge on statement,11
+Top up is not working even though I have my AMEX in apple pay.,apple pay or google pay,14
+show me how to top up,topping up by card,6
+What's the process to receive a second card?,getting spare card,8
+A seller is stating that they haven't received money yet when the money has already deducted from my account.,reverted card payment?,19
+What is the reason for my beneficiary to be disallowed?,beneficiary not allowed,10
+What am I supposed to do if the funds haven't show up from a transfer completed this morning?,pending transfer,18
+Show me the source of my money.,verify source of funds,7
+"I am not supposed to be charged a cash withdrawal fee, but I was.",cash withdrawal charge,14
+My Apple Pay top up with my American Express card is not working? Please tell me why,apple pay or google pay,17
+I sent a payment to the wrong account number - can that transaction be reversed? I am worried about accidentally giving my money away.,cancel transfer,24
+"My card got trapped inside an ATM, what should I do?",card swallowed,11
+How can I get my money that I didn't get from the ATM?,wrong amount of cash received,13
+I don't see a refund in my account.,Refund not showing up,8
+What do you charge for an exchange fee?,exchange charge,8
+I didn't make this payment!,card payment not recognised,5
+Is it possible to reactivate the card I thought I lost but found this morning in my jacket?,card linking,18
+A payment I didn't do shows in my app,card payment not recognised,9
+"I have arranged a transfer, but no longer need to send it. How do I stop the transfer?",cancel transfer,18
+Is there a way to see my money's source?,verify source of funds,9
+My money hasn't been transferred yet.,balance not updated after bank transfer,6
+I haven't received the money from the check I deposited.,balance not updated after cheque or cash deposit,10
+Why are you asking so many questions about who I am,why verify identity,11
+What works for identity verification?,verify my identity,5
+Which one are you?  Visa or Mastercard?,visa or mastercard,7
+There was a transaction this morning that I'd like to reverse.,cancel transfer,11
+I need a second card on this account for my daughter.,getting spare card,11
+What is the first step that I should take after my card has been stolen?,lost or stolen card,15
+How do I delete my account? I am dissatisfied with the service.,terminate account,12
+Can you please help me in canceling my order.,request refund,9
+Please tell me how I can receive a physical card,order physical card,10
+The day before yesterday I transferred funds to another account within the country.  The funds have not yet arrived.  I double and triple checked the account number and it was correct.  Why hasn't the transfer been completed yet?,transfer not received by recipient,38
+Why was I charged this extra fee while doing a transfer?,transfer fee charged,11
+I want a new card,getting spare card,5
+i have been trying to top up my account with a check but it won't work,top up by cash or cheque,16
+Why can I not transfer money into my account?,transfer into account,9
+"How long does it take for transfers to be approved?  I sent funds to my girlfriend, and she says that she has not seen any approved funds in her account.",transfer not received by recipient,30
+I made a payment and it was reverted and wanted to know why?,reverted card payment?,13
+I have been travelling overseas and I need to change my PIN. Can you tell me how this is done?,change pin,20
+"The card I thought was lost was just in my jacket, so can I reactivate it since I found it this morning?",card linking,22
+I want to use auto top-up. Is there a limit?,automatic top up,10
+I made a payment that seems to be stuck. It's been a couple of days already. Can you tell me how long it will take?,pending card payment,25
+Exchange rate for my card payment is wrong,card payment wrong exchange rate,8
+I need a refund on a direct debit that shows in the app because I did not make it.,direct debit payment not recognised,19
+How can my friends top up my account?,topping up by card,8
+What does it mean to have a pending cash withdrawal?,pending cash withdrawal,10
+Can you make sure I get a MasterCard and not a Visa?,visa or mastercard,12
+I thought it was free to make a withdrawal. So how much does it cost now?,cash withdrawal charge,16
+I want to use cash to top up.,top up by cash or cheque,8
+Is my daughter eligible to open an account?,age limit,8
+I have a problem with my account. I tried to transfer some funds and the message came back declined. Can you help me?,declined transfer,23
+What is the reason that my top-up is still pending?,pending top up,10
+"Hello, I was just went through my recent transaction on my bank account and I just noticed that I was charged twice at a place that ate at this past week. Can I get that second transaction removed from my account?",transaction charged twice,41
+Can you tell me when the transfer will be completed?,pending transfer,10
+How do I top-up while traveling?,automatic top up,6
+It says pending status for my payment. Why?,pending card payment,8
+How do I go about exchanging currencies with this app?,exchange via app,10
+I'd like to have it delivered on Saturday.  Is that possible?,card delivery estimate,11
+Reason for my card to decline,declined card payment,6
+Why did I get charged a fee for transferring money?,transfer fee charged,10
+I am trying to complete a transfer but I keep getting an error message.,beneficiary not allowed,14
+Why am I seeing a fee for transferring money?,transfer fee charged,9
+ATM only gave me $20 instead of $100,wrong amount of cash received,8
+Why haven't I gotten my payment yet?,pending card payment,7
+Where can I link a new card?,card linking,7
+What do I do if my Google pay top up isn't working?,apple pay or google pay,12
+What's going on with my balance? Shouldn't it be a bit higher since I deposited a cheque a day ago?,balance not updated after cheque or cash deposit,20
+Will I get extra charges?,transfer fee charged,5
+"I got double charged from something, what can I do?",transaction charged twice,10
+Where can i find my top-up verification code?,verify top up,8
+"Hello, I have a pending transaction in my account due to an ATM machine that wasn't working. In any case if the transaction goes through, after how long can I get my money back?",pending cash withdrawal,34
+would I need to pay extra for exchanging currencies?,exchange charge,9
+"Can Google Pay be used for top up, please help?",apple pay or google pay,10
+"found card, how to put it back in app",card linking,9
+Will you help me unblock my pin after putting in the wrong pin too many times?,pin blocked,16
+What should I do if I can't prove my identity.,unable to verify identity,10
+Please verify my source of funds.,verify source of funds,6
+How do I link the new card?,card linking,7
+I completed I transfer the day before yesterday in this country. The transfer still is not complete. I've checked on the account number multiple times to make sure that it is the right one. Can you check to see what's going on with this?,transfer not received by recipient,44
+"How long do tranfers from a UK account usuallt take for you? I just made a transfer and nothing shows up, so just wondering if things went ok",balance not updated after bank transfer,28
+I transferred some money a couple days ago but haven't received it yet. How long should I expect to wait?,balance not updated after bank transfer,20
+Hi something is going on with the app.  I see some payments I didn't make?,card payment not recognised,15
+Help me. My transfer was declined. How could this happen?,declined transfer,10
+"I normally have no issues making transfers, so why am I suddenly being told it is not possible?",beneficiary not allowed,18
+How long does a transfer from the UK account usually take? After completing the transfer it is not showing up. I need to know that everything I actually went okay.,balance not updated after bank transfer,30
+"Hello, Please look into this matter urgently. As i have lost my wallet and i can see one withdrawal, now i do not want to loose more money.",cash withdrawal not recognised,28
+When my card expires what is the cost of a replacement and how fast?,card about to expire,14
+i cannot get virtual card to work,virtual card not working,7
+Does a discount apply if I exchange currencies frequently?,exchange charge,9
+help me find where this money came from,verify source of funds,8
+Is there a charge for sending out more cards?,getting spare card,9
+Are top-ups allowed using Apple Pay?,apple pay or google pay,6
+I could not get the top-up to go through,top up failed,9
+My phone is missing.,lost or stolen phone,4
+I noticed a duplicate charge on my statement.,transaction charged twice,8
+How can I find an ATM that accepts this card?,atm support,10
+This exchange rate you use is awful! Please tell me this is a mistake and not the official interbank exchange rate!,card payment wrong exchange rate,21
+Can I put my found card back into the app on my phone?,card linking,13
+What is the estimated time on an urgent transfer from China?,transfer timing,11
+Is there a fee for paying by card?,card payment fee charged,8
+Why do I see an extra fee on my statement?,extra charge on statement,10
+How to unblock my PIN?,pin blocked,5
+I thought crypto top up with something you offer. This is not working. The money has been deducted from my account. Can you find out what's going on?,top up reverted,28
+Will I have to wait much longer for my new card to arrive?,card arrival,13
+Why is my ATM withdrawal still pending?,pending cash withdrawal,7
+I can't find how to top up my account with a check.  Where is that?,top up by cash or cheque,15
+My card needs to be activated asap,activate my card,7
+"I've got a problem - I purchased an item maybe a week or two ago, but to the payment came back to my account! I've already got what I ordered, so why are the payment funds showing up in my account?",reverted card payment?,41
+Where can I find the auto-top option?,automatic top up,7
+I want to end my account,terminate account,6
+"Hello, I tried to take some cash out of the ATM but I looked at my statement and it still shows that it's pending. Is the machine broken? Will I receive my money back or will I be charged for this?",pending cash withdrawal,41
+Why would a cash withdrawal still be pending?,pending cash withdrawal,8
+I do not understand why my pass-code is not working.,passcode forgotten,10
+is there a reason that my payment didnt go through,declined card payment,10
+Is my PIN the same thing as my passcode?,get physical card,9
+What is the cost for physical cards?,order physical card,7
+"Apple pay is not accepting my American Express card, can you assist me with this problem?",apple pay or google pay,16
+Why am I being charged extra when I withdrew money?,cash withdrawal charge,10
+Why was a fee changed for my transfer?,transfer fee charged,8
+The seller just told me he didn't get paid. After reviewing my account it did subtract the balance but now it has added it back to my account. I need you to please take care of this promptly.,reverted card payment?,38
+Can I reactivate my card? I reported it lost and found it this morning in my jacket.,card linking,17
+can i see money source?,verify source of funds,5
+Why was I charged a random fee for a transfer I made?,transfer fee charged,12
+"Not living in same place, need to change details",edit personal details,9
+I am paid by my employer in GBP; do I need to do anything in the app to indicate this?,receiving money,20
+IS there anywhere that a card cannot be delivered?,order physical card,9
+where has my transferred money gone?,transfer not received by recipient,6
+What do I need to do to request cash back? The ATM actually just gave me the wrong amount. The app I actually chose the right amount.,wrong amount of cash received,27
+My product was faulty.,request refund,4
+how do i avoid charges in the future,card payment fee charged,8
+how do I find the code to verify the top up card?,verify top up,12
+How would I be able to make changes to my personal details?,edit personal details,12
+Can you tell me why my transfer is failing and help resolve?,failed transfer,12
+Mastercard is preferred to me.,visa or mastercard,5
+"There are transactions that I don't remember making, i think someone might have gotten my card details and is now using it.",compromised card,22
+Is topping up with cash allowed?,top up by cash or cheque,6
+I just found out from the seller that my money didn't go through. I checked my account and it was deducted at first but now it's back in my account. Can you  please fix this for me quickly?,reverted card payment?,38
+I bought something this morning and the payment is still pending,pending card payment,11
+How can I prove who I am?,verify my identity,7
+I got money overseas and the exchange rate was wrong,wrong exchange rate for cash withdrawal,10
+Can you please explain to me why there is an extra €1 fee in my statement?,extra charge on statement,16
+What should I do if my card doesn't work?,card not working,9
+"I have a transfer from the US, How long is the wait?",transfer timing,12
+My Google pay top up isn't working.,apple pay or google pay,7
+I bought something and now I want a refund.,request refund,9
+"Hello, I recently ordered an item and I need help with cancelling and processing a refund as soon as possible. It's very important that I get my refund quickly.",request refund,29
+How much is the limit for top-ups?,top up limits,7
+There was a charge applied when I used my card.,card payment fee charged,10
+No refund showing in my statement.,Refund not showing up,6
+I haven't gotten my credit card in the mail.,card arrival,9
+Hello I changed my mind and really need a refund on something I bought recently. Can you please cancel the transaction and get me my money back. Please it's urgent.,request refund,30
+can i use my app to get a virtual card,getting virtual card,10
+What is the process for setting up and account for my child?,age limit,12
+I was overcharged an additional pound.,extra charge on statement,6
+"It's declining my transfers. Normally this works, but my card is being declined now and I've tried more than once.",declined transfer,20
+What's the limit to how much I can top up?,top up limits,10
+Is it possible to access my phone from the hotel/,lost or stolen phone,10
+How do I fix my card if it is broken?,card not working,10
+Can someone assist me with activating my card?,activate my card,8
+"I asked for $40 and I only received $20, what happened?",wrong amount of cash received,11
+Can I change my pin number at a cash machine?,change pin,10
+i have a pending top-up,pending top up,5
+"I made a big purchase that I regretted and cancelled, the merchant said that my refund was submitted. Can you confirm to me that all of my money was truly returned to me?",Refund not showing up,33
+Whats the limit on my top up,top up limits,7
+Is the top-up amount unlimited?,top up limits,5
+What can i pay with out  fees,card payment fee charged,7
+I'm not seeing my cash deposit showing up in my account.,balance not updated after cheque or cash deposit,11
+Can I use Apple Pay to top-up?,apple pay or google pay,7
+I've been checking my statement to see if I've received a refund I requested from a seller a while ago has arrived. But it has not. This should have come back to me already. Can you help me figure out why it's not here and get my money back?,Refund not showing up,49
+Why did you charge me more for my purchase? It was a foreign currency and you didn't offer market rate,card payment wrong exchange rate,20
+What if I type in the wrong PIN too many times?,pin blocked,11
+"I've been waiting for a pending transfer to go through for a while now, and don't see any reason why I've been waiting this long.  I know that I have the correct account details, so that isn't the problem.",pending transfer,39
+"I need to top up, but I have to use an international card.  Is there a cost for that?",top up by card charge,19
+I don't recognize the direct debit payment from the app.,direct debit payment not recognised,10
+"I've used my account frequently over the last month to manage my payments from abroad for my new place. I noticed that my fees have suddenly increased. As a frequent customer, shouldn't I be rewarded rather than suddenly being subject to a new fee?",transfer fee charged,44
+I want to activate the card.,activate my card,6
+Can you help me retrieve my card?,lost or stolen card,7
+May I get an account for my daughter?,age limit,8
+How can I tell if someone else is using my card?,compromised card,11
+"If I get another card, what kind of fees am I looking at?",getting spare card,13
+What steps do I take to unblock my PIN?,pin blocked,9
+"I lost my phone, what should I do?",lost or stolen phone,8
+I would like to use this cheque to top up.  Can you tell me how to do that?,top up by cash or cheque,18
+"There is a pending payment on my account, what does this mean?",pending card payment,12
+are you sending me my card?,card delivery estimate,6
+I made a transfer and was charged an extra fee!,transfer fee charged,10
+How long does it take to get my money,transfer timing,9
+What is the reason I got rejected for using my disposable virtual card to pay a subscription to the gym?,virtual card not working,20
+My card has been compromised. I see a bunch of online shopping charges that I didn't make. I need to freeze it immediately.,compromised card,23
+I can still see money in my account after making a payment,balance not updated after bank transfer,12
+The refund I asked for isn't showing up,Refund not showing up,8
+Why is it showing that my account has been charged a dollar that is showing as pending?,extra charge on statement,17
+My beneficiary didn't receive my transfer,beneficiary not allowed,6
+What can I do to track the card you sent me?,card arrival,11
+My card information seems to have been stolen! I don't know where these transactions came from and I've never even been to the city where they were made. I need my card blocked ASAP so this person can't keep using my card.,compromised card,42
+Is it ok for a friend to send me money?,receiving money,10
+"I'd like to get a refund for something I bought, is that possible?",request refund,13
+Why was there a fee when I pulled cash?,cash withdrawal charge,9
+help my money isnt showing up,balance not updated after bank transfer,6
+What's the tracking on the card you sent?,card arrival,8
+I need to close my account as soon as possible.,terminate account,10
+"Can you let me know where my refund money is? I requested a refund a few days back, but it's not showing up yet.  Do you guys have the money yet? Maybe it's just not in my account.  Let me know when it will become available, please.",Refund not showing up,47
+How can i get a refund for something i just bought?,request refund,11
+How do I link a new card in the app?,card linking,10
+Can I use my card while on vacation overseas?,card acceptance,9
+I don't have the means to prove my identity.,unable to verify identity,9
+My physical card is not working,card not working,6
+Can I top up for free using a European card?,top up by card charge,10
+Why is my cash withdrawal still showing as pending?,pending cash withdrawal,9
+"Hi, I sent a payment to the wrong account number - can you cancel it as soon as possible?",cancel transfer,19
+"My money has gone missing. I had recently added money in, and saw it was there and went through. Now it's missing. What is happening?",top up reverted,25
+Who can purchase a disposable virtual card?,get disposable virtual card,7
+"Changed details is essential, what steps do I take to do so?",edit personal details,12
+When do you charge fees on accounts? I just saw a charge on my statement.,card payment fee charged,15
+Do you have any fees if I want to add money using an international card.,top up by card charge,15
+How do I find out how or where this transaction on my account came from?,card payment not recognised,15
+Why is my payment declined? It looked like everything worked ok and my account was fine.,declined card payment,16
+My card is not working when I try to use it.,card not working,11
+Can friends transfer money to each other?,receiving money,7
+I am unable to access my app due to forgetting my passcode.,passcode forgotten,12
+i need to know about exchange rates,exchange rate,7
+oh my god I lost my card! what should I do?,lost or stolen card,11
+Am I able to stop a transfer?,cancel transfer,7
+I think the exchange rate on my card payment is incorrect.,card payment wrong exchange rate,11
+"I have an account at another bank, but I want to transfer some of the money to my account here.
+.",transfer into account,21
+Can I top up any amount?,top up limits,6
+The ATM cancelled a transaction on me when I was trying to get some cash out.,declined cash withdrawal,16
+Will you tell me how to exchange USD for GBP in the app?,exchange via app,13
+"I need to get a card, how do I do that?",order physical card,11
+When did I get a $1 extra fee on my statement?,extra charge on statement,11
+The app says I made a cash withdrawal even though I didn't.,cash withdrawal not recognised,12
+Will you charge me for exchanging foreign currencies?,exchange charge,8
+Where can I find the top up verification code?,verify top up,9
+"You will hear back from us about your verification results in 10 minutes to a one hour timeframe.  If these verification results do fail, please double-check to make sure your images are clear and have no glare or blur; your photos need to be fully readable.  You need to be 18 years of age or older and a resident of Switzerland or the European Economic Area to create an account.",unable to verify identity,70
+I have an incorrect charge and would like a refund.,request refund,10
+Can I top up using my apple watch?,apple pay or google pay,8
+can I use it in any country?,country support,7
+Why was I charged a higher exchange rate when I bought something abroad?,card payment wrong exchange rate,13
+I am wondering if International Transfers take longer. I a made a transfer from France two days ago and believed it would be here already. Please let me know when I will get it!,balance not updated after bank transfer,34
+I would like a Visa card.,visa or mastercard,6
+How long does it take for deliver to the US?,card delivery estimate,10
+Can I withdraw money from another bank and transfer it into my empty account?,transfer into account,14
+"How do I activate my card, so that I can start using it?",activate my card,13
+I'm still waiting for my top-up to go through,pending top up,9
+The exchange rate is incorrect for my payment.,card payment wrong exchange rate,8
+What happens if my card payment is cancelled?,reverted card payment?,8
+How do I know which countries you provide service in?,country support,10
+Where can I check to see where the money in my account came from?,verify source of funds,14
+"I'm going to travel, can I have it add money automatically in certain intervals?",automatic top up,14
+A friend was telling me about her disposable cards. What would I have to do to be able to get that feature?,disposable card limits,22
+How is an exchange rate calculated?,exchange rate,6
+How can I verify my top up?,verify top up,7
+I tried to withdraw cash from your ATM but my transaction was cancelled.,declined cash withdrawal,13
+Your company is lame. Shut down all my account services right now.,terminate account,12
+Is ordering a new card from China available?,card about to expire,8
+I checked the app and my balance has not been updated for the cash or cheque deposit.,balance not updated after cheque or cash deposit,17
+"I have a card that expires in the coming month, do I have to specifically ask for the updated card?",card about to expire,20
+"I used my card to make a payment a while ago and its still pending, Why is it taking so long?",pending card payment,21
+Is my fiat currency supported for both hold and exchange?,fiat currency support,10
+How can I fix this?  There is a double charge on my account.,transaction charged twice,13
+My card is stuck inside the ATM.,card swallowed,7
+I have a confusing payment appear on my statement and I don't recognise it!,card payment not recognised,14
+What are the cards and currencies that you support?,supported cards and currencies,9
+What do I do if my card has been lost or stolen?,lost or stolen card,12
+Which type of card will I receive?,visa or mastercard,7
+What do I have to do to get a Visa card?,visa or mastercard,11
+How long does it take for my top up to clear?,pending top up,11
+Please let me know what currency I can use to top up my account?,supported cards and currencies,14
+"How long does the ""pending"" period of a transfer take?",pending transfer,10
+"I was told to verify my identity, how do I do that?",verify my identity,12
+I need to make several disposable cards per day.,disposable card limits,9
+My card activation is failing.,activate my card,5
+Why can't I get cash from the ATM?,declined cash withdrawal,8
+I have a direct debit I didn't make,direct debit payment not recognised,8
+My salary comes in GBP can I change my options somewhere?,receiving money,11
+What's wrong with my ID? I can't verify it.,unable to verify identity,9
+What is the delivery time for US?,card delivery estimate,7
+I had a payment reverted and would like to figure out why.,reverted card payment?,12
+Why wasn't my contactless accepted at the metro?,contactless not working,8
+I believe my card has been compromised because of a strange withdrawal,cash withdrawal not recognised,12
+The ATM won't give me my card back. I need it back now!,card swallowed,13
+What locations allow me to withdraw money?,atm support,7
+How do I actually obtain a card myself?,order physical card,8
+It looks like I was charged twice for a single transaction,transaction charged twice,11
+I have a payment in my statement that is off,card payment not recognised,10
+the transfer went through but now it has been pending for quite a while. i need this to go through already,pending transfer,21
+My latest transfer seems to be missing.,balance not updated after bank transfer,7
+It is extremely important that I cancel the transfer I made yesterday and put the money into a different account.  Is this possible?,cancel transfer,23
+It has been forever ago that I made an order online. The product simply is not coming. Just give me back my money because I'm not paying these people.,request refund,29
+Can my salary be received and transferred to my current currency in my country?,receiving money,14
+Can you tell me when my card will arrive?,card delivery estimate,9
+Someone mugged my and stole everything.  I can't use the app.  What should I do?,lost or stolen phone,15
+Could google pay and top up be together?,apple pay or google pay,8
+What ATMs can I use my card?,atm support,7
+There's a cash withdrawal I am certain I did not make,cash withdrawal not recognised,11
+how does my statement get updated so i know when a refund will reflect on my balance,Refund not showing up,17
+How long will a cash withdrawal be pending?,pending cash withdrawal,8
+The payment for the card did not go through,declined card payment,9
+Can I use an auto top-up option?,automatic top up,7
+is there a way to do automatic top up,automatic top up,9
+Why is my transfer taking so long. I thought it was supposed to only take 1 day if I made a transfer to someone. Can you wee what went wrong?,transfer not received by recipient,30
+Are purchases returnable for full refund?,request refund,6
+I must make a transfer from China and it is urgent. How long before the transfer is complete?,transfer timing,18
+I topped off my card is that something you will charge me for?,top up by card charge,13
+I can't see my refund in my history.,Refund not showing up,8
+How long do I have to wait for Europe transfers?,transfer timing,10
+Why can't I use my card?,card not working,6
+Can I use a transfer to receive my transfer?,receiving money,9
+How do I link the new card that I just got from you guys?,card linking,14
+I used my card and there was a fee,card payment fee charged,9
+Do you offer cards for those in other countries?,country support,9
+How do I make my top up complete?,pending top up,8
+I keep checking my statements but nothing shows up.I requested a refund a long time ago but seems like it's not submitting my account for some reason. Can you please help me get the money back from the seller for me,Refund not showing up,41
+I think I am having an issue with withdraws on my card. It was declined on the way to work this morning. This hasn't happened in the past.,declined cash withdrawal,28
+My account is locked because I used the wrong pin too many times.  Please help.p,pin blocked,15
+I would like for someone to tell me which fiat currencies that your company supports.,fiat currency support,15
+What is the rate for exchange fees?,exchange charge,7
+what is the leadtime for a new card to show up in the mail?,card delivery estimate,14
+I don't know what a pending payment is.,pending card payment,8
+Why are my payments not working and show pending?,pending card payment,9
+Where do I order additional cards?,getting spare card,6
+I would like to top up my account automatically. How do I do that?,automatic top up,14
+phone is gone,lost or stolen phone,3
+Can you issue both a Visa and a Mastercard to me?,visa or mastercard,11
+It appears my top-up has not gone through.,pending top up,8
+Why is it taking so long for my money to appear in my account? I have been waiting a week!,balance not updated after cheque or cash deposit,20
+I'm trying to purchase a flat but i need my first payment for my mortgage to go through first. I keep getting an error. I'm not sure what is going on but i need help making this transfer.,failed transfer,38
+How long does it take for cards to be delivered after ordering them?,card delivery estimate,13
+"Hi, I am trying to buy something online, but i think there is some issue in my card. As payment is reverted. Please help me in this as i am facing the same issue from last two weeks.",reverted card payment?,38
+I made a transfer from France a couple days ago and don't see the transaction yet. How long does an international transfer take?,balance not updated after bank transfer,23
+How do I verify the top up?,verify top up,7
+When will I get a virtual card? I haven't gotten one yet,getting virtual card,12
+My top up is still pending,pending top up,6
+i live in portugal. do you operate here?,country support,8
+What places accept my card?,card acceptance,5
+Where can I find the auto-top up feature?,automatic top up,8
+The cash I wanted wasn't there.,wrong amount of cash received,6
+Hello. I'm trying to transfer some money to a friend but it keeps getting rejected. can you help me?,failed transfer,19
+I want to stop my account,terminate account,6
+Help me cancel a transaction.,cancel transfer,5
+How can I get my PIN unblocked?,pin blocked,7
+I entered the correct pin but I still couldnt get funds.,declined cash withdrawal,11
+The app doesn't believe its me.,unable to verify identity,6
+"Please help me, there is a transaction in the incorrect account.",cancel transfer,11
+I haven't received my pin,get physical card,5
+How to order a virtual card,getting virtual card,6
+How do i authenticate a top-up card?,verify top up,7
+Why was I not allowed to do a transfer to a beneficiary?,beneficiary not allowed,12
+How can I top up my account by bank transfer?,transfer into account,10
+My identity verification didn't work,unable to verify identity,5
+Can I top-up any amount I wish on any given day?,top up limits,11
+"I transferred money to another country several days ago, but my transaction is still pending. i have checked that the accounts are keyed in correctly. what sees to be the problem?",pending transfer,31
+How can I obtain a virtual card?,getting virtual card,7
+Can you tell me what i steps i should take since my card was stolen?,lost or stolen phone,15
+"phone is gone, what should i do",lost or stolen phone,7
+i tried to do a transfer to an account but it didn't work,beneficiary not allowed,13
+How do I get my refund back?,request refund,7
+Is there a fee for topping off by transfer?,top up by bank transfer charge,9
+Hello I changed my mind and really need a refund on one of things I bought recently. Can you please cancel the transaction and get me my money back. Pls it's urgent,request refund,32
+Where is the closest ATM I can use?,atm support,8
+How can I request cash back? The ATM just gave me the wrong amount that I've been charged though...,wrong amount of cash received,19
+"I sent a payment, but the person I sent it to says they don't have it",transfer not received by recipient,16
+What type of ID do you accept?,verify my identity,7
+In which countries does your app work,country support,7
+"I made a transfer for my rent payment about 2 days ago, but my landlord hasn't received it yet. It shows as done on my  side, and I've double check all account numbers and they are correct. Can you verify that the transaction was actually made?",transfer not received by recipient,46
+How do i set up my credit card to send transfers?,topping up by card,11
+"help, lost my card",lost or stolen card,4
+What exactly is the exchange fee?,exchange charge,6
+Why can't I transfer money to a beneficiery?,beneficiary not allowed,8
+The exchange rate I was charged for a purchase was not right.,card payment wrong exchange rate,12
+"I am tired of getting charged fees, and I have no idea why, please let me know what/when you charge fees for.",card payment fee charged,22
+Top up not available in my wallet.,topping up by card,7
+Do you offer SWIFT transfers?,top up by bank transfer charge,5
+I dont have identification,unable to verify identity,4
+I see a direct debit transaction in the app that is not mine,direct debit payment not recognised,13
+"Hi, My card is getting declined continuously when i am trying to top-up. Request you to look into this issue or tell me any other alternatives.",top up failed,26
+What is with the need to have all my ID information?,why verify identity,11
+I want to transfer money. How do I do that for my account?,transfer into account,13
+"For the disposable cards, what are the restrictions?",disposable card limits,8
+Can you show me how to top up with Google play?,apple pay or google pay,11
+Can I change my PIN online?,change pin,6
+Can I edit my details?,edit personal details,5
+The exchange rate looks wrong on a holiday purchase,card payment wrong exchange rate,9
+"My Netflix subscription says that there is an issue with my card information, but I thought everything was fine. Why would it be declined?",card not working,24
+Is there a reason that my transfer failed?,failed transfer,8
+"I requested a refund from a seller a while ago, but when I check my statements it doesn't show up. Can you help me get my refund.",Refund not showing up,27
+My transfer is still pending,pending transfer,5
+Where do you need to live to receive card,order physical card,9
+"I tried to withdraw $100, all it gave me was $20.",wrong amount of cash received,11
+Should I be seeing a fee applied for my money transfer?,transfer fee charged,11
+Please tell me why I was charged additionally when I used the card.,card payment fee charged,13
+"i need a refund from you because the merchant is refusing, can you do that?",Refund not showing up,15
+why would a merchant refuse a payment,reverted card payment?,7
+What does pending payment mean?,pending card payment,5
+Can I change my PIN on my phone?,change pin,8
+There is a charge for 1£ on my statement.  I do not think that I bought anything that costed 1£.  What is going on?,extra charge on statement,24
+I couldn't transfer to an account.,beneficiary not allowed,6
+Can I reactivate a card?,card linking,5
+"If I ordered my new card last week, how much longer should I wait to receive it?",card arrival,17
+I have some transactions on my account I did not make. Can you cancel my card and prevent further use.,compromised card,20
+My transaction went through but I was charged a fee. Why?,transfer fee charged,11
+I think my card is lost.  What do I do?,lost or stolen card,10
+Why was there a fee for my cash withdrawal?,cash withdrawal charge,9
+I was mistakenly charged a fee for using my card.,card payment fee charged,10
+An extra fee has been added to my card payment is this correct?,card payment fee charged,13
+How long does a transfer transaction take?,transfer timing,7
+I attempted to get cash in the ATM but I was denied,declined cash withdrawal,12
+Do you need my birthdate?,why verify identity,5
+Why was my cash withdrawal cancelled at the ATM?,declined cash withdrawal,9
+I believe there is a mistake because a payment I didn't make shows in my app.,card payment not recognised,16
+What went wrong with my transfer?,declined transfer,6
+Am I able to Top Up with Apply Pay?,apple pay or google pay,9
+My app says I withdraw funds from my account through an ATM.,cash withdrawal not recognised,12
+I got charged a service fee on my account. Can it be waived since I didn't know about it before?,card payment fee charged,20
+Why was my transfer stopped ?,beneficiary not allowed,6
+What foreign exchange rate will I get?,exchange rate,7
+I have a reverted top up I made and wanted to know why it didn't go through.,top up reverted,17
+How can I add money to my account from another account I have?,transfer into account,13
+I have a transfer that was declined.,declined transfer,7
+Can I cancel a transfer I made,cancel transfer,7
+Would I be charged any fees if I added money to my account using an international card?,top up by card charge,17
+I made a transfer from France two days ago now but there hasn't made it there yet. Do international transfers take longer?,balance not updated after bank transfer,22
+"I want to get a Visa and Mastercard, is it possible to get both from you?",visa or mastercard,16
+How do I exchange currencies with this,exchange via app,7
+How long does it take for a top up to be approved?,pending top up,12
+Will you work with any fiat currencies?,fiat currency support,7
+What is the verification code for my top up card?,verify top up,10
+Google play top up help?,apple pay or google pay,5
+"I purchased something and the seller hasn't received the money yet, but it has been deducted from my account.",reverted card payment?,19
+How do I fill out the identity check?,verify my identity,8
+Can you tell me when my money transfer will go through,pending transfer,11
+Why is allowance not being given to my beneficiary?,beneficiary not allowed,9
+So I just went to the ATM to get some cash.  I input that I needed 100 pounds but I only got 80.  I have the receipt  and I am in need of the extra money.  How do I go about obtaining the missing amount?,wrong amount of cash received,45
+Is my new card activated?,activate my card,5
+A transaction shows duplicate times.,transaction charged twice,5
+Will I be charged for receiving money?,top up by bank transfer charge,7
+My disposable virtual card was rejected.,virtual card not working,6
+Why does my payment appear as pending?,pending card payment,7
+How do I use the disposable cards?,get disposable virtual card,7
+Will my other US credit card be accepted?,supported cards and currencies,8
+What could the reason be that my payment card was declined?,declined card payment,11
+Unknowingly to me the payment sent to seller has been redeposied back in my account. I do not know why it would take out the payment and then put it back in my account. Can you resolve this as soon as possible?,reverted card payment?,42
+When do I set up my card PIN?,get physical card,8
+"I need to verify a payment to my new landlord. I transferred the first rent payment a few days ago. While it shows on my side, the landlord is saying he hasn't received it yet. Can you verify that it has processed?",transfer not received by recipient,42
+Is there a way to link cards if I have one of yours?,card linking,13
+How many times can I use my disposable card?,disposable card limits,9
+How much more do you charge for currency exchange?,exchange charge,9
+Why are there fees for using a card?,card payment fee charged,8
+How can I change the currency I'm exchanging from AUD to GBP?,exchange via app,12
+"How long is a top up supposed to be pending, because an hour is too long! Can you fix this to go through?",pending top up,23
+Why didn't my transfer complete?,failed transfer,5
+"what is going on, i have entered my passcode and its not working",passcode forgotten,13
+When can I expect my card to arrive?,card delivery estimate,8
+When will I recieve my new card?,card arrival,7
+where exactly does money come from,verify source of funds,6
+How do I change my address ?,edit personal details,7
+How do I cancel a purchase?,request refund,6
+How come there is an extra fee on my statement?,extra charge on statement,10
+Can I use check to deposit?,top up by cash or cheque,6
+Is there a fee to make a transfer?,top up by bank transfer charge,8
+my atm transaction was wrong,wrong amount of cash received,5
+Can you tell me why I was charged $1 for a transaction?,extra charge on statement,12
+Why wasn't my bank balance updated?,balance not updated after bank transfer,6
+Is USD free to top up with a US card?,top up by card charge,10
+Can I use the apple watch to make a top-up?,apple pay or google pay,10
+Why is the ATM not allowing me to get cash?,declined cash withdrawal,10
+Why did the ATM swallow my card?,card swallowed,7
+How far is the closest ATM from me?,atm support,8
+I need my refund as soon as possible. What else do I have to do?,Refund not showing up,15
+There are fraudulent charges that I didn't make on my card. Can you please put in the safeguards necessary to stop this from happening anymore?,compromised card,25
+I want to top up my account. Can I do it with Google Pay?,apple pay or google pay,14
+My card is expiring so how fast can I get a new one and how much will it be?,card about to expire,19
+Can you tell me the restrictions for the disposable cards?,disposable card limits,10
+Why hasn't the app verified my identity?,unable to verify identity,7
+Is there an alternative to a physical card?,getting virtual card,8
+How do I get my card out of the ATM?,card swallowed,10
+Please help me cancel a transaction.,cancel transfer,6
+Why am I being charged for transferring money?,transfer fee charged,8
+I need an ATM right now!,atm support,6
+What's the procedure with currency exchange?,exchange via app,6
+Tried using my ATM card earlier at one of your locations for the first time.  It didn't work.  What is going on?,declined cash withdrawal,22
+What kind of fees will I pay when I transfer?,transfer fee charged,10
+I cannot see the card PIN anywhere?,get physical card,7
+"I tried to withdraw some funds from my card, but was declined. How can I get my money?",declined cash withdrawal,18
+There is an odd 1£ charge that appears as pending on my statement. What's the reason for that? I haven't purchased anything for a pound.,extra charge on statement,25
+Why do you need all these details about my identity?,why verify identity,10
+Transfers are supposed to be free.  I just got a fee tacked on  to something I bought abroad.  Not cool.  Figure out how to remove it.,transfer fee charged,26
+Why hasn't a transaction I did to my friend arrived yet?,transfer not received by recipient,11
+"I have a question about ATM transactions. Can I take money out of an ATM when I'm traveling abroad? And, can I get the money in my home currancy?",wrong exchange rate for cash withdrawal,29
+Can I use it outside of Europe?,country support,7
+"Last Saturday, I was charged extra for the exchange rate on my payment. Is something wrong?",card payment wrong exchange rate,16
+It's been some time since refilled the top-up.,pending top up,8
+Why is the transaction to my friend still pending?,transfer not received by recipient,9
+The cash I asked for still hasn't been received,wrong amount of cash received,9
+"Can I get a physical card for free, or is there a charge?",order physical card,13
+My payment was stopped,reverted card payment?,4
+Currently my card is broken.,card not working,5
+"My phone was stolen yesterday, can you help me with this?",lost or stolen phone,11
+I want to get few more physical cards,getting spare card,8
+I have a duplicate payment on my card.,transaction charged twice,8
+how long does a US transfer take,transfer timing,7
+"Hello I made a bank account transfer from the UK. The transfer was a couple hours ago, nothing has shown up yet.  Can you check to see if everything okay. Please.",balance not updated after bank transfer,31
+"I purchased something abroad, and the exchange rate that was applied was wrong.",card payment wrong exchange rate,13
+"Everything I have was stolen yesterday making it so I don't have access to the app, what should I do?",lost or stolen phone,20
+I'm upset because I got charged a ridiculous fee when making an ATM withdrawal over a holiday weekend.  It didn't notify me beforehand either or I wouldn't have ever done it.,wrong exchange rate for cash withdrawal,31
+Could you tell me the fiat currencies that you work with?,fiat currency support,11
+Will I be charged for adding money by transfer?,top up by bank transfer charge,9
+Cancelling a transaction,cancel transfer,3
+How long does it take for a top-up?,pending top up,8
+"I think something went wrong, I didn't get the right amount.",wrong amount of cash received,11
+Will I be charged for a top off transfer?,top up by bank transfer charge,9
+What physical locations can I use cash to top up?,top up by cash or cheque,10
+Can you show me how to verify the top-up card?,verify top up,10
+I tried to make a transfer and it failed.,failed transfer,9
+I don't know what this Direct Debit payment on my account is for.,direct debit payment not recognised,13
+What currency can I use to add money?,supported cards and currencies,8
+"On the card that is coming, what's the tracking info?",card arrival,10
+The transger I tried to make failed.,failed transfer,7
+I have used all of my PIN tries. What should I do now?,pin blocked,13
+Can I order a card please?,order physical card,6
+What steps can I take if someone else is using my card?,compromised card,12
+Can I change my pin through the app?,change pin,8
+I am not sure where my phone is.,lost or stolen phone,8
+Where can I withdraw money from?,atm support,6
+Why were there additional charges when I transferred funds?,transfer fee charged,9
+I have a problem with a transfer. It didn't work. Can you tell me why?,declined transfer,15
+What do I do if I can't prove my identity?,unable to verify identity,10
+I received the wrong amount of cash.,wrong amount of cash received,7
+My account seems a bit off and getting weird charges.,transaction charged twice,10
+When can I expect delivery?,card delivery estimate,5
+Why did you charge me extra?,extra charge on statement,6
+Why hasnt my top up gone through yet?? I thought it was suppose to be instant? Am I wrong? Why is it still pending?,pending top up,24
+I had trouble with an incorrect rate being applied when using the ATM with foreign currency.,wrong exchange rate for cash withdrawal,16
+Why do i have to verify my top-up card?,verify top up,9
+Can I change my in at all ATM's?,change pin,8
+I am out of money in my account and I was wondering if I could do a bank transfer is put more in it?,transfer into account,24
+I don't recognize the direct debit payment on my account.,direct debit payment not recognised,10
+Are there a certain amount of transactions i can do with one disposable card?,disposable card limits,14
+I need to add money to my account. Can I do so via bank transfer?,transfer into account,15
+What is the exchange fee that is charged?,exchange charge,8
+I can't use the app because I got mugged yesterday and they took everything. I need some help.,lost or stolen phone,18
+Am I permitted to have a spare card?,getting spare card,8
+How many transactions can I do with my disposable card?,disposable card limits,10
+"I draw out money from your ATM during holidays, and was charged insanely. I wouldn't have done it, if i had a little sense about the shocking charges.",wrong exchange rate for cash withdrawal,28
+I haven't received my virtual card.,getting virtual card,6
+Why are all my card payments being declined?,declined card payment,8
+"I used my card to top up, but now I don't see the money in my account.",topping up by card,17
+What does it mean if my cash withdrawal does not show up properly?,pending cash withdrawal,13
+"I can't transfer any money from my account to my friend's account, it keeps rejecting it. Can you tell me why? I have enough funds in my account to transfer.",failed transfer,30
+Why was I charged extra when paying with card?,card payment fee charged,9
+How can I find a way to transfer money without it being rejected?,declined transfer,13
+Can I use my bank account to send me more money?,transfer into account,11
+I don't recognize some transactions.  Is someone else using it?,compromised card,10
+How can I stop someone from using my card after I lost it yesterday.,lost or stolen phone,14
+How do I know if i need a disposable card?,get disposable virtual card,10
+What fee will be charged for exchanges?,exchange charge,7
+What currencies do you support?,fiat currency support,5
+Whats the max I can top up,top up limits,7
+I was getting cash and the card got stuck inside,card swallowed,10
+terminate my account please,terminate account,4
+How are the exchange rates for transfers calculated?,exchange rate,8
+"I made a transfer and the receiver did not get the right amount its lesser than what it should be,Now I have to transfer more money to make up for the missing amount . Can you please help me about this, what should be done",transfer fee charged,45
+It seems that something went wrong with my exchange. I changed Russian Ruble into UK pounds but have been charged entirely too much!,card payment wrong exchange rate,23
+I'm wanting to get a Visa card today.,visa or mastercard,8
+A refund for a recent return has not arrived on my card.,Refund not showing up,12
+Can you tell me what the exchange fee is?,exchange charge,9
+What is minimum age for an account?,age limit,7
+I topped up about half an hour ago and the charge is still pending. I'm a new customer and today is my first time doing this. Can you fix it? It doesn't seem to be working.,pending top up,36
+"My card has not been delivered yet and its been a week since I ordered it, please help",card arrival,18
+Why did the app deny my top-up?,top up failed,7
+Do you offer any discounts for someone who exchanges currencies frequently?,exchange charge,11
+"I am trying to exchange AUD for GBP, how do I do that?",exchange via app,13
+How can I get my card out of the stupid ATM that ate it?,card swallowed,14
+"I found my card that I thought I had lost, I need to reactive it, please help.",card linking,17
+I have to verify my identity. What do I need to do?,verify my identity,12
+my cash withdrawal has not come out of my account yet.,pending cash withdrawal,11
+I need to change my data.,edit personal details,6
+Do I need to pay more for exchanging currencies?,exchange charge,9
+Is there a reason my transfer failed?,failed transfer,7
+Duplicate transactions appear on my account,transaction charged twice,6
+Why is my beneficiary not being allowed to get payment services?,beneficiary not allowed,11
+"It seems you keep declining my transfers. Before, it's always worked very well.Just now when I tried to buy something the card was declined. I tried more than once and it was the same thing each time.",declined transfer,37
+What's the foreign exchange rate I will receive?,exchange rate,8
+How can I get money in my home currency while I'm traveling internationally? I wanted to take it out of a local ATM but am worried that I will get charged extra fees.,wrong exchange rate for cash withdrawal,33
+I want to close my account now.,terminate account,7
+Transaction showing up many times.,transaction charged twice,5
+I would like to terminate my account.,terminate account,7
+Is there a maximum for top-ups?,top up limits,6
+What currency is acceptable for a top up?,supported cards and currencies,8
+I misplaced my phone so I can't use the app! Does this mean I can't use my card?,lost or stolen phone,18
+"lost card found, want to put it back in app",card linking,10
+Please let me know how to place an order for a virtual card,getting virtual card,13
+My top-up has not posted.,pending top up,5
+There are two of the same charge on my statement.,transaction charged twice,10
+I see a direct debit that isn't mine? How can I get my money back?,direct debit payment not recognised,15
+"I can't be sure, but I think that someone may be using my card.",compromised card,14
+Delete my account now please.,terminate account,5
+Please check my payment from last Saturday as I feel I have been overcharged on the exchange rate.  Thank you.,card payment wrong exchange rate,20
+"I need to activate my card, how is that done?",activate my card,10
+The top up failed,top up failed,4
+Do you have a tracking number for the card I was sent?,card arrival,12
+What forms of ID should I use for verification?,verify my identity,9
+Can I use my apple watch to top-up?,apple pay or google pay,8
+My wallet was taken and I see that someone is using my card!   Please help me!,cash withdrawal not recognised,16
+Why use a disposable card?,get disposable virtual card,5
+"If I lost my phone, what steps do I need to take to stop someone from using my account?",lost or stolen phone,19
+How much is it to receive money?,top up by bank transfer charge,7
+Why is my beneficiary not working?,beneficiary not allowed,6
+Can I get my card fast tracked?,card delivery estimate,7
+I added money but my top-up wasn't processed by the app.,top up failed,11
+I need to cancel a transaction please!,cancel transfer,7
+"The exchange rate you're using is terrible - this can't be the official interbank exchange rate, can it?",card payment wrong exchange rate,18
+Why is the exchange rate so high? This should have been a much higher amount of cash for that to apply.,wrong exchange rate for cash withdrawal,21
+Do you offer account's for minors?,age limit,6
+What is the maximum top up?,top up limits,6
+Why won't my top up work,top up failed,6
+Can I use my virtual card for recurring monthly payments?,virtual card not working,10
+It won't let me verify my identity.,unable to verify identity,7
+what is the cost for exchanging currencies?,exchange charge,7
+I wanted to know why there is a transfer of mine pending.,pending transfer,12
+When will I be able to see my refund?,Refund not showing up,9
+What do I do if my card is not working?,card not working,10
+It seems I need to get information on limits for top-ups.,top up limits,11
+Why was there an extra charge when I transferred money?,transfer fee charged,10
+"I desperately need to top-up my card, so why is it being declined? Can you solve this for me? I need to use my card immediately!",top up failed,26
+I need my card ASAP!,card delivery estimate,5
+What should I do?  I topped off but the app reversed  it.,top up reverted,12
+I transferred some money to a friend of mine who urgently needs some money right now. How long will it take to get to her?,transfer not received by recipient,25
+Can you explain why I was charged extra when I used the card?,card payment fee charged,13
+I tried to do a transfer and it's saying it declined.,declined transfer,11
+Could I get a mastercard if that's reasonable?,visa or mastercard,8
+What currencies can my account be in?,fiat currency support,7
+"Hello. How long does it usually take to transfer money to another country? I've made sure all the information is correct, but the transfer still says that it's ""pending.""",pending transfer,29
+I wish to be able to top up with cash.,top up by cash or cheque,10
+Can I directly deposit my salary to this account?,receiving money,9
+What should I do if my physical card isn't working?,card not working,10
+Can I automatically top-up when traveling?,automatic top up,6
+Can I get an account for my daughter?,age limit,8
+"My card info was stolen, what do I do?",compromised card,9
+Can you lookup my password?,passcode forgotten,5
+Why is there an identify check?,why verify identity,6
+Can you please reactivate my card?,card linking,6
+Is there a way for you to find out why my account was deducted from a seller when I didn't approve of it?,direct debit payment not recognised,23
+Will I get a visa or Mastercard?,visa or mastercard,7
+What are the fees associated with top up via transfer?,top up by bank transfer charge,10
+can other people use the app to add money to my account,topping up by card,12
+"Hello, in these holidays i have been overcharged on the amount i have withdrawn on one of your ATMs. I did not had any clue about the horrible charges otherwise i would not have withdrawn.",wrong exchange rate for cash withdrawal,35
+I have a disposable virtual card. Is there a limit to how many times I can use it?,disposable card limits,18
+I made the incorrect payment for my rent yesterday and this needs to be fixed by no later than tomorrow. How can you help?,cancel transfer,24
+I'm still awaiting for the completion of the transaction.,transfer not received by recipient,9
+Exchange rate on a purchase was incorrect,card payment wrong exchange rate,7
+What is the number of transactions I get with a disposable card?,disposable card limits,12
+Can I get a Visa card?,visa or mastercard,6
+I tried paying with my disposable virtual card earlier but it was rejected. What can I do to fix this?,virtual card not working,20
+Where Is the top up verification code found?,verify top up,8
+Can I use a cheque to top up my account,top up by cash or cheque,10
+"It seems my card payment was completed twice. I paid at the store previously and the first one did not seem to go through. After a second attempt, it did go through. I now see within the app that I have been charged twice with one of them pending. Can you please remove the pending amount because it is clearly something that was declined?",transaction charged twice,64
+I sent money to my family last Friday but they don't have it.,transfer not received by recipient,13
+"I'm trying to verify my top-up card, but I can't find the code...?",verify top up,13
+How do I activate auto top-up when traveling?,automatic top up,8
+Is it possible to use an ATM when I am not in the country and make a withdraw with out extra fees?,wrong exchange rate for cash withdrawal,22
+What country's money can I hold currency in?,fiat currency support,8
+"Hae, I already completed my 3D secure authentication when I tried the crypto top up but it's still not working for me. I also don't understand what happened to the money in my account",top up reverted,34
+It's been a couple days how much longer do I have to wait for my transfer?,transfer timing,16
+When will I receive the cash payment from the check I deposited?,balance not updated after cheque or cash deposit,12
+"Hae there, I have a transaction that is in progress despite the fact that the ATM was not working, what do I do to avoid being charged?",pending cash withdrawal,27
+Where can I go to find out how to verify my identity?,verify my identity,12
+In the app I see a direct debit that I don't recognize.,direct debit payment not recognised,12
+Cancel Transaction,cancel transfer,2
+Talk me through modifying my details.,edit personal details,6
+My top-up didn't go through,top up failed,5
+Tell me where I can find the auto top up feature and a little bit about it please.,automatic top up,18
+Is it possible to link a new card?,card linking,8
+I need a transaction reversed from my account.,transaction charged twice,8
+Can I use any card and currency?,supported cards and currencies,7
+where can I see who sent me funds,verify source of funds,8
+I can't see a top-up top-up verification code.,verify top up,8
+Where are the ATMs that I can use Mastercard?,atm support,9
+"While on vacation in Spain I think someone saw my PIN and I now need to change it, can I do this at an ATM in Spain?",change pin,27
+Where are you getting your exchange rates from?,exchange rate,8
+How do I get my card to work?,card not working,8
+Do I need to go to an office to change my pin?,change pin,12
+Is it possible to obtain both a Visa and a Mastercard from you?,visa or mastercard,13
+There's an error with the rate that is charged.,card payment wrong exchange rate,9
+i need to expedite my card,card delivery estimate,6
+I pulled cash from the ATM earlier. Why is it still pending if I already have the cash?,pending cash withdrawal,18
+Why is my check still not showing up on my account? It's been a week already,balance not updated after cheque or cash deposit,16
+How can I reset my darned PIN number?,pin blocked,8
+I'm trying to purchase crypto via the app. I haven't been able to get it to go through. Am I doing something wrong?,beneficiary not allowed,23
+I think I was charged a different exchange rate than what was posted at the time.,wrong exchange rate for cash withdrawal,16
+How much is it to buy another card? I was hoping to buy another one.,getting spare card,15
+Do I get charged if I get money?,top up by bank transfer charge,8
+Please help.  The card won't work.,card not working,6
+How did you guys get your exchange rate?,exchange rate,8
+"A few weeks ago, a strange transaction was made on my account by a seller I don't know. I am quite sure I didn't do it and will like for you to check it for me.",direct debit payment not recognised,36
+Why do we need to verify a top-up card?,verify top up,9
+should i add money via bank transfer instead,top up by card charge,8
+How do I use bank transfer to top up my account?,transfer into account,11
+Is my card denied anywhere?,card acceptance,5
+What is the extra €1 on my statement for?,extra charge on statement,9
+Can I transfer money using the SWIFT service?,top up by bank transfer charge,8
+Why did the top-up fail?,top up failed,5
+How can I change my PIN?  Help.,change pin,7
+At which ATMs can I use this card?,atm support,8
+How long until the card arrives?,card delivery estimate,6
+Is there an age limit to open an account,age limit,9
+"There is an extra $1 charge on my statement, why is that?",extra charge on statement,12
+What are the places that you deliver cards to?,order physical card,9
+Is it possible for me to change my PIN number?,change pin,10
+May I transfer a cheque into my account?,top up by cash or cheque,8
+There is a charge for an additional pound.,extra charge on statement,8
+wheres my pin,get physical card,3
+What do you require to verify someone's identity?,verify my identity,8
+I made a mistake and need to cancel a transfer.,cancel transfer,10
+My transfer has been declined.,declined transfer,5
+Where do I go to see the source of my available money?,verify source of funds,12
+I lost my phone and need help so someone doesn't access my account.,lost or stolen phone,13
+What if my top up doesn't go through?,pending top up,8
+Do you support fiat currencies?,fiat currency support,5
+"My card arrived but I need to make it work in the app, how do I do that?",card linking,18
+"I've made a transfer, how long until the money reaches my account?",transfer timing,12
+What are the steps for changing my passcode?,passcode forgotten,8
+Can I top up my account with a check?,top up by cash or cheque,9
+DO you know the reason for the identity check?,why verify identity,9
+Please tell me why I am having problems transferring to a beneficiary.,beneficiary not allowed,12
+Why is my last cheque deposit taking so long?,balance not updated after cheque or cash deposit,9
+What do I do to verify a top-up?,verify top up,8
+What method do you use for the exchange rate?,exchange rate,9
+"I need to transfer something from China, How long will it take?",transfer timing,12
+How long do I wait for my PIN,get physical card,8
+Why is verification for my identity needed?,why verify identity,7
+I can't remember my passcode.,passcode forgotten,5
+Why wasn't my payment to beneficiary X approved?,beneficiary not allowed,8
+How do I get extra physical cards?,getting spare card,7
+Is there an age limit to get an account?,age limit,9
+Can you track my card for me?,card arrival,7
+Do you have an age limit?,age limit,6
+What do I have to do to change my pin?,change pin,10
+I cannot remember my passcode.,passcode forgotten,5
+How is my PIN sent?,get physical card,5
+I need my PIN unlocked.,pin blocked,5
+I need help from someone in your department with finding my nearest ATM.,atm support,13
+"I sent a cheque to you a few days ago and the deposit has yet to appear in my account. I need this money, what is the problem?",balance not updated after cheque or cash deposit,28
+"I need assistance finding out why I am unable to top-up my card, it keeps getting refused.  It is extremely imperative I get this resolved quickly.",top up failed,26
+Is it possible to top up using a cheque?,top up by cash or cheque,9
+Can I set my own top-up limit?,top up limits,7
+"I might need to exchange between USD and GBP, is this possible with your app?",exchange via app,15
+Who can send me money?,receiving money,5
+I would like to know the countries you are offer services in?,country support,12
+"I want to know which currencies and cards are supported, can you provide a list?",supported cards and currencies,15
+How do I use disposable cards?,get disposable virtual card,6
+It's not letting me transfer money to my beneficiery.,beneficiary not allowed,9
+When should I expect my card to arrive?,card delivery estimate,8
+What do I do now that I can't use this card?,card not working,11
+Is there a way for me to check my balance?,verify source of funds,10
+What fees are there for adding money using an international card,top up by card charge,11
+I would like to get additional physical cards at this time,getting spare card,11
+Why has my card been declined?,declined card payment,6
+"I want to reactivate my card, I found it after thinking it was lost.",card linking,14
+can you assist me in activating my card?,activate my card,8
+What transfer methods do you accept?,transfer into account,6
+How do I stop fraud to my account?,compromised card,8
+Why is there a charge for $1 on my account?,extra charge on statement,10
+what do I need to do if the ATM kept my card?,card swallowed,12
+How can I verify my identity?,verify my identity,6
+"Can you send me a Mastercard, instead of a Visa?",visa or mastercard,10
+Where do you export the cards to?,order physical card,7
+can i get a card if i live in the US?,country support,11
+How can I check for an unsupported merchant for my transfer request?,declined transfer,12
+I would like a  physical card sent to me.,order physical card,9
+Can you unblock my pin because I put the wrong one too many times.,pin blocked,14
+I am interested in a Visa or Mastercard. Do you offer them?,visa or mastercard,12
+Can it be delivered on a certain date?,card delivery estimate,8
+How do I go about changing my PIN?,change pin,8
+How do I go about ordering a new bank card?,card about to expire,10
+Can I apply for one of your cards if I live in the EU?,country support,14
+Why was my top-up rejected?,top up failed,5
+"There seems to be an additional charge of £1 on my statement, what is the reason for this?",extra charge on statement,18
+I can't find the top-up card verification code.,verify top up,8
+I lost my card n need a new one.,lost or stolen card,9
+I can't find the card PIN.,get physical card,6
+What are the limitations on the disposable cards?,disposable card limits,8
+What all is needed for the identity verification?,verify my identity,8
+What is this direct debit in my statement?,direct debit payment not recognised,8
+What is the timeframe for a transfer in Europe?,transfer timing,9
+Is there something wrong with the transferring functions? I keep trying to transfer funds and only get an error message.,beneficiary not allowed,20
+"Someone stole my phone, what is my next step?",lost or stolen phone,9
+I have been charged twice for the same thing!,transaction charged twice,9
+I need to know where do my funds come from,verify source of funds,10
+"Hi, I was just checking over my card transactions and notice I was charged twice for a restaurant visit this week. Can you please remove one of these false charges from my account?",transaction charged twice,33
+Would it be possible for me to get a second card?,getting spare card,11
+This disposable virtual card is not working.,virtual card not working,7
+Can i set up an auto top-up?,automatic top up,7
+How do I transfer money between two of my accounts?,transfer into account,10
+"Needed gas, been delayed for half an hour.Please fix it!",pending top up,10
+What are the current exchange rates?,exchange rate,6
+why isn't my top-up going through?,pending top up,6
+Why is it important to verify my identity?,why verify identity,8
+I would like to pay by cheque.,top up by cash or cheque,7
+I may have entered the PIN wrong and the account is blocked.  What do I have to do to get it unblocked.,pin blocked,22
+I think someone stole my card number and brought stuff in different places that I have never been to. I need to suspend any further purchase on my credit card.,compromised card,30
+My credit card seems to have been declined for top up. Why is it not going through? Can you tell me what's going on?,top up failed,24
+I think someone else is using my card.,compromised card,8
+Yesterday I had my phone stolen.  Please advise what I should do.,lost or stolen phone,12
+Will there be any fees for top ups?,top up by card charge,8
+Who is giving me my money?,verify source of funds,6
+What are the steps for  making a transfer for topping up?,transfer into account,11
+Salary in GBP has been received. Does it need to be configured into another place?,receiving money,15
+My card was stolen. What do I need to do?,lost or stolen card,10
+Is there a way to get a virtual card?,getting virtual card,9
+My last name has changed and I need to update my account details.,edit personal details,13
+What are the policies of disposable cards?,disposable card limits,7
+At what age can I open an account?,age limit,8
+What do I do now my credit card has been swallowed by the ATM?,card swallowed,14
+Tell me if there is a top-up limit.,top up limits,8
+How long will it take for the money to reach my account?,transfer timing,12
+What countries have access to this service.,country support,7
+"Hello, I just checked my card transactions and saw that I was charged twice for a restaurant visit I did earlier this week. Is it possible to remove one of them and get my false paid money pack?",transaction charged twice,38
+Can money be exchanged from one currency to another?,exchange via app,9
+How do I check to see why my card payment was declined?,declined card payment,12
+card is being used by someone else,compromised card,7
+"Hi, I just looked at my card transactions and saw that I've been charged twice for a restaurant I went to this week. Can you remove the double charge, please?",transaction charged twice,30
+How can i get new card?,contactless not working,6
+I am not able to verify my id. Why?,unable to verify identity,9
+"Out of the blue, my card stopped working.",card not working,8
+Do I need to order a new card if mine is expiring?,card about to expire,12
+Is there a problem with your system being down or something? I have already tried 5 times to issue a standard transfer but I'm getting nowhere.,failed transfer,26
+"I don't want this account anymore, how do I delete it?",terminate account,11
+How can it be that my Card is not functioning anymore?,card not working,11
+Is there an auto top up feature?,automatic top up,7
+Will I be charged for receiving the money?,top up by bank transfer charge,8
+"My PIN got blocked, help.",pin blocked,5
+When can I expect the transfer to be complete?,transfer timing,9
+I'd like my account to be deleted. I'm not satisfied with the service you provide.,terminate account,15
+Which atms allow me to change my pin?,change pin,8
+My card is not working.,card not working,5
+How can my friend give me money?,receiving money,7
+can i get a virtual card,get disposable virtual card,6
+i can not see my top up,topping up by card,7
+Help me!  I don't know what my password is.,passcode forgotten,9
+What is happening?  I have tried to transfer money 5x already.  Is the system down?  This shouldnt be happening as this is a basic transfer.,failed transfer,25
+how do i get a pin for my card,get physical card,9
+I need my virtual card,getting virtual card,5
+"I need to transfer something ASAP from China, how long will it take to post to my account?",transfer timing,18
+When did you send me my new card?,card arrival,8
+How can I exchange AUD for GBP?,exchange via app,7
+"My money is gone. I had topped up recently and saw it was there and went through, but now it's disappeared, what is happening?",top up reverted,24
+"While transferring money, its getting error out as my transfer is not possible. Please help me in this as earlier i was able to do it successfully.",beneficiary not allowed,27
+I want to use my card. How do I activate it?,activate my card,11
+Can a friend top up my account,topping up by card,7
+How do I find out where my funds came from?,verify source of funds,10
+What caused my top-up to be returned?,top up reverted,7
+Do you have a problem with EUR exchanges?,fiat currency support,8
+My disposable virtual card wouldn't process my payment?,virtual card not working,8
+Why is my top-up showing as cancelled?,top up reverted,7
+I need to order a new card.,order physical card,7
+How do I get a new card sent to China?,card about to expire,10
+Can I have money in more than one currency in my account?,fiat currency support,12
+Please explain how I use the disposable cards?,get disposable virtual card,8
+Can I revive a physical card.,order physical card,6
+What is my top-up limit?,top up limits,5
+Tell me what I should do after my card expires.,card about to expire,10
+Can I add a card to back into the app?,card linking,10
+Can my password be reset if I do not have it?,passcode forgotten,11
+My salary is in GBP - what should I do?,receiving money,10
+I want to inactivate my account.,terminate account,6
+I withdrew cash and I think the exchange rate is wrong.,wrong exchange rate for cash withdrawal,11
+"It's been two weeks and I haven't gotten my card, what do I do?",card arrival,14
+Which countries do you work with?,country support,6
+Can I use my salary for this?,receiving money,7
+My credit card got declined for top up! What's going on? Can you check on why it didn't go through?,top up failed,20
+Are cards available to those outside of the UK?,country support,9
+"If I want to send out more cards, do you charge extra for that?",getting spare card,14
+I'm having difficulties changing AUD for GBP. How do I do this?,exchange via app,12
+Is there a limit for the amount I can top up?,top up limits,11
+Is there a charge to use a Top up card in the US?,top up by card charge,13
+Can i have a virtual card?,getting virtual card,6
+"How do I know what my account is set to, I am paid in GBP?",receiving money,15
+Can you give me info about what to do when my card expires?,card about to expire,13
+Is there a limit to the top-ups someone can do?,top up limits,10
+What is the process for activating my card and using it?,activate my card,11
+How do I validate my identity.,verify my identity,6
+Can I use as many top-ups as I want?,top up limits,9
+can i go into my app to find my pin,get physical card,10
+Is it possible to top-up automatically?,automatic top up,6
+Will you set a limit to my top-up?,top up limits,8
+"I'd like to make a SEPA transfer to my account, but will I be charged?",top up by bank transfer charge,15
+Can I have my card activated?,activate my card,6
+Can it specifically be delivered on a certain date?,card delivery estimate,9
+Why is my physical card not working?,card not working,7
+How come there is a $1 extra charge on my statement?,extra charge on statement,11
+I think youre system may be broken because I have tried transfer money 5x and it isnt working!  I'm not doing anything complicated it is what I usually do.,failed transfer,29
+I tried to pay with my card and it didn't work,declined card payment,11
+Why would you decline my card?,declined card payment,6
+Can I get spare cards?,getting spare card,5
+What is the proper way to activate a card?,activate my card,9
+When I got cash I believe that the exchange rate was wrong,wrong exchange rate for cash withdrawal,12
+Why did my top-up not work?,top up failed,6
+"I am wanting to refill my card, is there a charge?",top up by card charge,11
+Why can't I see the top up I made?,topping up by card,9
+"I need to deposit my virtual card, how do i do that.",get disposable virtual card,12
+Could you send me and up date on the arrival of my card?,card arrival,13
+"Hi, I have done a topup, but my money was reverted. Please look into this issue.",top up reverted,16
+why do i have to verify top up?,verify top up,8
+"I want a disposable virtual card, how do I do that?",get disposable virtual card,11
+Can you tell me the status of my new card?,lost or stolen card,10
+"If my phone was stolen, do I need to do anything?",lost or stolen phone,11
+Can you tell me what I need to do to have my pin changed?,change pin,14
+I updated by balance with a cheque yesterday but it isn't showing on my account. Did something go wrong?,balance not updated after cheque or cash deposit,19
+How can I dispute a direct debit charge on my account?,direct debit payment not recognised,11
+Is there a fee to order a physical card?,order physical card,9
+Will I be charged for topping up my account using a bank transfer?,top up by bank transfer charge,13
+How do I get a disposable virtual card as well?,get disposable virtual card,10
+Can I convert currency with the app?,exchange via app,7
+"I'm waiting for the ID verification to go through still, so is it too soon to use my account?",why verify identity,19
+I have tried sending a standard transfer five times and it hasn't gone through. What is the problem?,failed transfer,18
+Where is this card accepted?,card acceptance,5
+Can I use my card for online payments?,card acceptance,8
+I would like a card please.,order physical card,6
+Which currencies are allowed?,fiat currency support,4
+I lost my passcode.,passcode forgotten,4
+"Please help, the atm swallowed my card, what do I do?",card swallowed,11
+I have young kids. Can they use this service?,age limit,9
+Can I get money out of any machine?,atm support,8
+I am not recognized by the app.,unable to verify identity,7
+I've completely forgot the code to get into the app.,passcode forgotten,10
+Today I used my card at a restaurant and it was declined. Why?,card not working,13
+I can't get into the app with the passcode.,passcode forgotten,9
+How can I exchange USD and GBP in the app?,exchange via app,10
+Why has my top-up not worked?,top up failed,6
+"I deposited cash this morning, but it's not showing up in my account. Can you tell me where's my money?",balance not updated after cheque or cash deposit,20
+How do I transfer funds if I am paid in GBP?,receiving money,11
+Can I see the source of my available money?,verify source of funds,9
+Is there such thing as an auto top-up option?,automatic top up,9
+"If my top-up didn't transfer, what went wrong?",top up reverted,8
+My card is expiring soon.,card about to expire,5
+where do you find your exchange rates?,exchange rate,7
+Are you aware of any charges for receiving money?,top up by bank transfer charge,9
+Can I get a card although I'm not in the UK,country support,11
+Shopping on line I was declined when trying to buy something.,declined transfer,11
+How old do you have to be?,age limit,7
+My card payment failed.,declined card payment,4
+It declined my transfer.,declined transfer,4
+I forgot my passcode. Now what?,passcode forgotten,6
+What's the deal with verifying the top-up?,verify top up,7
+Can I use a bank transfer to add money to my account?,transfer into account,12
+Why has my card declined,declined card payment,5
+I would like to know what exchange rates you use?,exchange rate,10
+Is there a limit to my top-up?,top up limits,7
+I was removing a dollar amount from my account and now don't have access to my card.,card swallowed,17
+"I was trying to use contactless earlier, but it didn't work.",contactless not working,11
+Can this convert money?,exchange via app,4
+"Suddenly, my card won't work.",card not working,5
+There is a direct debit fee in the App that I didn't do.,direct debit payment not recognised,13
+I made a card payment but it didn't work. Why not?,declined card payment,11
+Hold old do my kids have to be to use the service?,age limit,12
+Why is my PIN blocked?,pin blocked,5
+How can people transfer money to me?,receiving money,7
+How long should it take for my new card to arrive in them mail? What should I do if I never receive it?,card arrival,23
+"My salary is in GBP, do I need to exchange it before putting it into my account?",receiving money,17
+Can I use my card at an ATM?,atm support,8
+after i got married i need to change my name,edit personal details,10
+How can I change USD to GBP?,exchange via app,7
+"I'm interested in using fiat currencies, which do you support?",fiat currency support,10
+what currencies can I receive my salary in with this?,receiving money,10
+Where do I get a disposable virtual card?,get disposable virtual card,8
+How many top-ups can be approved?,top up limits,6
+Help.  My card is broken.,card not working,5
+how to get a new card in china,card about to expire,8
+Is there a reason why top-up needs verifying?,verify top up,8
+How much will it cost me for a SEPA transfer?,top up by bank transfer charge,10
+I can't get my card out of the ATM,card swallowed,9
+How do I find my PIN number?,get physical card,7
+Show me how can my friends top up my account.,topping up by card,10
+I left my phone at the hotel.,lost or stolen phone,7
+What systems do you have in place for my security when using my card for everyday purchases?,get disposable virtual card,17
+What other currencies are available to change to?,exchange via app,8
+Why did my cash deposit not show up?,balance not updated after cheque or cash deposit,8
+I have one other credit card from the US. Do you take it?,supported cards and currencies,13
+When will you be taking orders for disposable virtual cards?,get disposable virtual card,10
+How do you determine your exchange rates?,exchange rate,7
+I must make several disposable cards per day.,disposable card limits,8
+"I want to add money to my international card, so are there any fees charged to do this?",top up by card charge,18
+Is a SWIFT transfer acceptable?,top up by bank transfer charge,5
+The ATM did not give me my card back?,card swallowed,9
+How do I top up by card?,topping up by card,7
+What are the age requirements for service?,age limit,7
+Can I open up an account for my child?,age limit,9
+I am asking to end my account.,terminate account,7
+I don't want to give you all my identify details.,why verify identity,10
+Where am I able to get my PIN unblocked?,pin blocked,9
+I would like to have assistance with activating my card.,activate my card,10
+How long does it take for a transfer to reach my account?,transfer timing,12
+"Top up my card please, which y'all support?",supported cards and currencies,8
+As my kids get older are they able to get set up with their own accounts?,age limit,16
+How do I change my details?,edit personal details,6
+How do I go about changing my address?,edit personal details,8
+What is the formula for your exchange rate?,exchange rate,8
+The card PIN is not visible anywhere?,get physical card,7
+"I have my residency in the US, but I would love to get a card.",country support,15
+Can you unblock my account?  I entered the PIN wrong.,pin blocked,10
+I just had a wedding and I want to take my spouses name.,edit personal details,13
+"I live in America, but I would like a card.",country support,10
+I'm trying to activate the auto-top up function. Where is it?,automatic top up,11
+Can this card be used at all ATMs?,atm support,8
+atm ate my card,card swallowed,4
+I haven't been sent my new pin!,get physical card,7
+"I need to know this, where do my funds come from?",verify source of funds,11
+Reasons for top up cancellation.,top up reverted,5
+Will I be charged a fee to top up using a debit or credit card?,top up by card charge,15
+Can I set up to my account to automatically top up?,automatic top up,11
+Are there restrictions on new cards in China?,card about to expire,8
+Why do I need to verify the top-up?,verify top up,8
+How many different currencies can I hold money in?,fiat currency support,9
+What do I do to Top up my card?,topping up by card,9
+Who can request disposable cards?,disposable card limits,5
+Are cards from the US accepted?,supported cards and currencies,6
+Can I see where my money came from?,verify source of funds,8
+Lost password,passcode forgotten,2
+Editing my personal details,edit personal details,4
+"What did you do with my money??? I just topped up, I saw the money was there, but now it's gone!! What did you do with it?",top up reverted,27
+Are there going to be fees from adding money with an international card?,top up by card charge,13
+"Is it possible to go ahead and log in, although I have not been confirmed yet?",why verify identity,16
+Did you revert my top up?,top up reverted,6
+"My funds are low, can I auto top up?",automatic top up,9
+Help me with a PIN change.,change pin,6
+What source do my fund come from?,verify source of funds,7
+I would like to move money from one account to another to top off my account. Can you explain how I can do that?,transfer into account,24
+I want to transfer money from another account into this one.,transfer into account,11
+I still want to use my account but haven't verified is that OK?,why verify identity,13
+"Disaster, I've totally forgotten my passcode, can you help me?",passcode forgotten,10
+"My card expires soon, will you send me one automatically?",card about to expire,10
+"My phone was stolen, what can I do?",lost or stolen phone,8
+I have transfered to my account before but it is being declined now?,declined transfer,13
+Will there be a charge for topping up by account with a SEPA transfer?,top up by bank transfer charge,14
+How can disposable cards be used?,get disposable virtual card,6
+What currencies are accepted to add money?,supported cards and currencies,7
+I have kids and I'm curious at what age could they start to use your service.,age limit,16
+"If my card expires next month, will I need to order a new one?",card about to expire,14
+how can i get it to add money automatically while travelling,automatic top up,11
+What do I do if the ATM took my card?,card swallowed,10
+How do I set up my card PIN?,get physical card,8
+I topped up and now my money is not there anymore! What happened to it?,top up reverted,15
+How do I auto top-up?,automatic top up,5
+How do you decide what the exchange rates are?,exchange rate,9
+I tried to top-up but it got denied.,top up failed,8
+Where can I see where funds came from?,verify source of funds,8
+"If my account is low in funds, can I set an auto top-up?",automatic top up,13
+"In the app, where do I find my card PIN?",get physical card,10
+I have forgotten my passcode,passcode forgotten,5
+Is my card valid everywhere?,card acceptance,5
+I am looking to transfer some money from my other bank account into this one.,transfer into account,15
+Which cards do you support for top up?,supported cards and currencies,8
+What kind of fee is there to top-up my account?,top up by bank transfer charge,10
+The ATM machine ate my card.,card swallowed,6
+Can I wait for you to send me a new card when mine's about to expire?,card about to expire,16
+where can I get the info for my funds,verify source of funds,9
+Can I already use my account although the identity verification has not passed yet?,why verify identity,14
+Which fiat currencies are supported?,fiat currency support,5
+"You can do that in just a few seconds. Go to account, hit activate, and follow the directions from there.",activate my card,20
+"I got mugged yesterday and they took everything. I can't use the app, so I need some help.",lost or stolen phone,18
+Where is my PIN?,get physical card,4
+Is there a list of where I can use my card?,card acceptance,11
+Can I have money transferred into my account at different intervals along my trip?,automatic top up,14
+I believe my top up has failed,top up failed,7
+"In a month, my card will reach its expiration date, am I required to request the next card?",card about to expire,18
+Do all ATMs accept this card?,atm support,6
+What is the minimum age limit?,age limit,6
+I cannot try my PIN anymore.,pin blocked,6
+"How long does it take to activate the card, as it does not look like its working?",activate my card,17
+What fiat currencies are used with holdings and exchanges?,fiat currency support,9
+Where is my top-up verification code?,verify top up,6
+"If I were to transfer, what would the cost be?",top up by bank transfer charge,10
+I have lost my credit card in the ATM!,card swallowed,9
+Are new cards available from China?,card about to expire,6
+Help me unblock my PIN.,pin blocked,5
+What fiat currencies do you support?,fiat currency support,6
+Can I tell what business will take this card?,card acceptance,9
+The app failed to verify me.,unable to verify identity,6
+"When will I get a new card when I order it, and how much will it cost.",card about to expire,17
+How do I top up?,transfer into account,5
+What ATM locations are near me?,atm support,6
+What should I do if my passcode won't work?,passcode forgotten,9
+Is it possible to change from USD to GBP with your App?,exchange via app,12
+"I need to transfer some money, can I use my credit card?",topping up by card,12
+What are the charges for receiving a SEPA transfer?,top up by bank transfer charge,9
+"My phone was stolen, what should I do?",lost or stolen phone,8
+Tell me why my transfer is declined.,declined transfer,7
+Are there any places that I can't use the disposable cards at?,disposable card limits,12
+Can my 8 year old grandson open an account at the bank?,age limit,12
+how to recover my passcode,passcode forgotten,5
+Please explain why my transfer attempt was declined. Thank you.,declined transfer,10
+The app failed to verify my id.,unable to verify identity,7
+What currencies can I use?,supported cards and currencies,5
+Why have my top ups been canceled?,top up reverted,7
+I am travelling and I was wondering what your exchange rates are,exchange rate,12
+Whats the maximum number of disposable cards that I can get?,disposable card limits,11
+I need Australian dollars instead of UK currency.,exchange via app,8
+Can my PIN be changed in any cash machine?,change pin,9
+How can I exchange currencies in the app?,exchange via app,8
+Can I order a disposable virtual card?,get disposable virtual card,7
+Why is it required to verify my identity?,why verify identity,8
+I need to change my contact information.,edit personal details,7
+How do I change to AUD from GBP?,exchange via app,8
+Will any ATM's decline my card?,atm support,6
+Why did you revert my top up?,top up reverted,7
+What are all the fiat currencies that are supported for both exchange and holding?,fiat currency support,14
+"If I top up by card, what options do I have re: currency and card type?",supported cards and currencies,16
+Are there any fiat currencies that you will not work with?,fiat currency support,11
+Why do you need so much information about me,why verify identity,9
+How can I get disposable virtual cards?,get disposable virtual card,7
+Where do I get a disposable card,get disposable virtual card,7
+Are there limits on the virtual cards?,disposable card limits,7
+Why can't I make multiple payments with my virtual card?,virtual card not working,10
+I seem to have lost my card.,lost or stolen card,7
+How many purchases can I make with one disposable card?,disposable card limits,10
+"Will you accept my credit card, it my only one.",supported cards and currencies,10
+Can you make exchanges using the EUR?,fiat currency support,7
+Where do I go to change my PIN?,change pin,8
+"I need to reset my passcode, this one isn't working",passcode forgotten,10
+My virtual car is not working.,virtual card not working,6
+I'd like more info on getting a virtual card.,getting virtual card,9
+I need to change my personal details in my account.,edit personal details,10
+I'm having trouble proving my identity,unable to verify identity,6
+Explain why my top up has been reverted please.,top up reverted,9
+Is there a Mastercard ATM nearby?,atm support,6
+What do I do after the ATM takes my card.,card swallowed,10
+Do you offer services that hold money in different types of currency?,fiat currency support,12
+Why was my PIN blocked?,pin blocked,5
+I think my card is stolen!,lost or stolen card,6
+The app can't verify my information for identity proofing purposes.,unable to verify identity,10
+What will happen after my card expires?,card about to expire,7
+How do I add money to my card?,topping up by card,8
+I would like to change the the PIN on my card.,change pin,11
+How can I fix my contactless?,contactless not working,6
+I have an account that is empty of funds. Can I transfer some from another bank?,transfer into account,16
+What types of cards and money do you accept?,supported cards and currencies,9
+Any charges applicable for new card?,contactless not working,6
+Is it possible to top up by card?,topping up by card,8
+My money is nowhere to be found? I talked up earlier and seen it. Now it has vanished. What is going on?,top up reverted,22
+I lost my card. Can you help me?,lost or stolen card,8
+I need to withdraw money. Where can I do that?,atm support,10
+I lost track of my card,lost or stolen card,6
+"Help!  I fear that my card was stolen,",lost or stolen card,8
+How do I go about transferring money using my credit card?,topping up by card,11
+What is the process when my card is due to expire?,card about to expire,11
+Where is a Mastercard ATM?,atm support,5
+"I received my Virtual card information, but was unable to use it to make a purchase. Why did this happen and what can I do?",virtual card not working,25
+Where do I find a virtual card?,getting virtual card,7
+I didn't get my card back from the ATM.,card swallowed,9
+Am I the only one who can top-up my account?,topping up by card,10
+How can I go about ordering a virtual card?,getting virtual card,9
+I need to get a disposable virtual card?,get disposable virtual card,8
+Is there anywhere I can't use my card?,card acceptance,8
+"I would like a disposable virtual card, could I get one?",get disposable virtual card,11
+Where can I use my card to pay?,card acceptance,8
+In what places can I use my card?,card acceptance,8
+What are the steps to get my card back that was kept by the ATM?,card swallowed,15
+Will you please help me get my card back?,card swallowed,9
+How do I top up on my card?,topping up by card,8
+Can friends I have top-up my account?,topping up by card,7
+"My card will expire soon, do I need to order a new one?",card about to expire,13
+Will this card work all over the world?,card acceptance,8
+The ATM stole my card!,card swallowed,5
+How do I troubleshoot when contactless doesn't work?,contactless not working,8
+How come when I tried to pay contactless at the bus it didnt work?,contactless not working,14
+Where did my top-up go? I can't find it in my wallet,topping up by card,12
+Where can I use my Mastercard?,card acceptance,6
+Are there businesses that don't accept this card?,card acceptance,8
+Do you have a list of businesses that accept this card?,card acceptance,11
+My disposable virtual card won't work.,virtual card not working,6
+How do I use a card to top up?,topping up by card,9
+Why won't my virtual card work?,virtual card not working,6
+I can't use my virtual disposable card,virtual card not working,7
+I have a contactless that's broken.,contactless not working,6
+I cannot get my virtual card to function.,virtual card not working,8
+Are there any restrictions to where I can use my card?,card acceptance,11
+Is there a reason why my virtual card won't work?,virtual card not working,10
+I have a disposable card but it does not work?,virtual card not working,10
+In which stores can I shop with this card?,card acceptance,9
+Why was my virtual card rejected?,virtual card not working,6
+You can use it anywhere that accepts Mastercard.,card acceptance,8
+How can I know where my card will be accepted?,card acceptance,10
+The terminal I paid at wouldn't take my card. Is something wrong?,contactless not working,12
+How can I fix my card if the contactless function didn't work this morning?,contactless not working,14
+I can't do any business with this virtual card.,virtual card not working,9
+You accepts my card?,card acceptance,4
+Are there any limits to were my card is accepted?,card acceptance,10
+Can I use my card anywhere?,card acceptance,6
+I can't get a contactless payment to work.,contactless not working,8
+Are there any places that won't take my card?,card acceptance,9
+I'm confused ass to why my contactless is not working.,contactless not working,10
+What are the limits to where my card will be accepted?,card acceptance,11
+I've tried using my contactless in several locations today and it's not working anywhere. It seemed fine before. How do I get it to work again?,contactless not working,26
+Can I use my virtual card to complete transactions for memberships?,virtual card not working,11
+I need help fixing my contactless. It's not working anywhere I go today.,contactless not working,13
+The virtual card won't work.,virtual card not working,5
+I can't get my virtual card to work at all,virtual card not working,10
+My virtual card isn't working.,virtual card not working,5
+My disposable virtual card got rejected,virtual card not working,6
+Why wouldn't my contactless work for the metro?,contactless not working,8
+My contactless stopped working today no matter where I try to use it. How do I get it to start working again?,contactless not working,22
+Are my contactless settings correct? I tried to use it today but it wasn't working.,contactless not working,15
+How do I troubleshoot my contactless?,contactless not working,6
+Would reinstalling the app solve the problem?,contactless not working,7
+"I am having issues using contactless payments, could my card be damaged?",contactless not working,12
+My contactless is non-functional.,contactless not working,4
+"What is the reason when I tried to pay contactless at the bus, it didnt work?",contactless not working,16
+I'm confused. My contactless is suddenly not working anywhere that I try to use it. How do I fix it?,contactless not working,20

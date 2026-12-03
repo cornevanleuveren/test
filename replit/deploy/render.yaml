@@ -1,0 +1,24 @@
+# The demo Aspected that Replit apps call: one public web service. Render gives it HTTPS.
+# In Render: New > Blueprint, this repository, Blueprint path replit/deploy/render.yaml.
+# Render asks for the license key once; it makes the API token itself (Environment tab, to copy into
+# Replit's secrets as ASPECTED_API_KEY, with the service's https URL as ASPECTED_URL).
+services:
+  - type: web
+    name: aspected-replit-demo
+    runtime: docker
+    plan: standard            # 1 CPU, 2 GB: the plan sbb-aspected runs on
+    region: frankfurt
+    dockerfilePath: ./replit/deploy/Dockerfile
+    dockerContext: ./replit/deploy
+    healthCheckPath: /studio/  # /indexes and /status need the token, so they cannot be the health check
+    disk:
+      name: aspected-replit-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: ASPECTED_ACCEPT_EULA        # 0.4.0 does not start without it (docs.aspected.com/eula)
+        value: "true"
+      - key: ASPECTED_SERVER_STATIC_API_TOKEN
+        generateValue: true
+      - key: ASPECTED_LICENSE_KEY        # without it Aspected stops at 2 indexes
+        sync: false
